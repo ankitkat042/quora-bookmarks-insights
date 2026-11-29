@@ -1,6 +1,7 @@
 # Plan: from 1,912 Quora bookmarks to insights
 
-Status: revised after review (2026-11-29). Nothing below has run yet.
+Status (2026-11-29): steps 1-6, 9 and 10 have run; step 7 (your agree/disagree pass) and
+step 8 (2026 review) have not. See [What actually ran](#what-actually-ran) at the end.
 
 ## What we have
 
@@ -178,3 +179,32 @@ An independent reviewer critiqued the first draft against a sample of the data. 
 
 - No exact bookmark dates; only order.
 - No raw data, images or full answer text in the repo: the answers belong to their authors.
+
+## What actually ran
+
+All LLM steps ran as Claude Code subagents (option A). Prompts are in `analysis/prompts/`;
+everything between them is a script.
+
+| Step | How | Result |
+|---|---|---|
+| Redaction | `omit.txt` (kept local), applied before any analysis | 25 bookmarks excluded from every input and output; 24 chosen by review of all titles, 1 found by an extraction agent |
+| Images | `download_images.py --urls` for image-led bookmarks, first 8 images each | 2,803 images on disk (702 MB, not in the repo) |
+| 1. Extraction | `prepare_batches.py` → 30 agents (`extract.md`) → `validate_extract.py` | 1,887 records; 1,989 text quotes, all found verbatim |
+| 1b. Image pass | 8 agents (`fixup.md`) on 147 image-dependent bookmarks | 1,332 images opened in total; 56 claims transcribed from images, marked `source: image` |
+| 2. Split | `kind` + `insight_value` | 518 entertainment-only bookmarks, no findings drawn from them |
+| 3. Categories | 1 agent (`categories.md`) + 1 independent agent on 200 (`assign_check.md`) | 15 categories, 88% agreement (gate 85%) |
+| 4. Findings | platitude baseline (`platitudes.md`, written before any data) → 4 agents by category group (`findings.md`) → 1 merge agent (`merge.md`) | 113 → 100 findings, 15 generic, 6 cross-category themes |
+| 6. Support check | `stages.py pairs` → 3 agents on a different model (`support.md`) | 528 pairs: 459 supports, 65 partly, 4 no (dropped) |
+| 6b. Hand audit | 50 random pairs labelled blind by the main session | 0 wrong; 46/50 agree with the support check; disagreements only supports vs partly |
+| Scoring | `stages.py score` | distinct authors and questions, top-author share, in-field count; 14 strong, 85 moderate, 1 weak |
+| 9. Outputs | `publish.py --analysis`, `render.py`; executive summary written by hand from the scored findings | see README |
+
+Differences from the plan above:
+
+- **Findings were built per category group, then merged**, not over all claims at once: four
+  agents each saw about 500 claims, and a merge step joined 11 cross-category duplicates.
+- **Categories are one level** (15) with no subcategories, as the review recommended.
+- **The support check passed almost everything.** That is expected, because the finding agents
+  only listed claims that fit each rule, but it means the check mainly catches mis-citations,
+  not weak findings. The hand audit agrees with it.
+- **Claim types were recounted** from the data, because the merge input's counts did not add up.

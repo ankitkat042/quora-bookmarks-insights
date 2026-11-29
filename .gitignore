@@ -1,12 +1,15 @@
-# Personal data and third-party content: never committed.
+# Personal data and third-party content kept local.
 # raw/ holds the browser export, which includes a logged-in Quora page sample.
-raw/
-images/
+/raw/
+/images/
 quora-bookmarks-raw-*.json
-bookmarks.jsonl
-bookmarks.md
-image_notes.jsonl
-work/
+# Internal working dataset (the published one is data/bookmarks.jsonl, built by publish.py).
+# normalize.py's readable archive goes to work/ (on macOS "bookmarks.md" and the
+# published "BOOKMARKS.md" are the same file name).
+/bookmarks.jsonl
+/work/
+# The omit list names what was redacted and why; kept local.
+/omit.txt
 
 # OS / editor
 .DS_Store

@@ -99,6 +99,13 @@ def fetch(url, out_dir):
 
 def main(argv):
     limit = None
+    only = None
+    if "--urls" in argv:
+        # Restrict to the image links listed in this file, one per line.
+        i = argv.index("--urls")
+        with open(argv[i + 1]) as f:
+            only = {line.strip() for line in f if line.strip()}
+        argv = argv[:i] + argv[i + 2:]
     if "--limit" in argv:
         i = argv.index("--limit")
         limit = int(argv[i + 1])
@@ -121,7 +128,7 @@ def main(argv):
         for im in imgs:
             done = files.get(im["url"], {})
             have = done.get("file") and os.path.exists(os.path.join(out_dir, done["file"]))
-            if not have and im["url"] not in urls:
+            if not have and im["url"] not in urls and (only is None or im["url"] in only):
                 urls.append(im["url"])
     total = sum(len(v) for v in by_bookmark.values())
     todo = urls[:limit] if limit else urls

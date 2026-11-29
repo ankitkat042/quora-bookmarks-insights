@@ -1,0 +1,4408 @@
+{
+ "findings": [
+  {
+   "category": "self-improvement",
+   "categories": [
+    "self-improvement",
+    "education"
+   ],
+   "title": "Don't trade sleep for work or study",
+   "statement": "Sleeping less to gain hours for work or study lowers focus, creativity, output quality and learning (sleep, especially REM, consolidates memory), and below about six hours the impairment goes unnoticed, so protecting roughly seven to eight-plus hours makes people more effective overall; grades bought with lost sleep also leave people unsatisfied. Over half the self-improvement support is by one author (Andrew Ferebee); one answer notes that famous achievers slept anywhere from 3 to 11 hours.",
+   "rule": "Supports if the claim says insufficient sleep harms focus, productivity, learning, results or wellbeing, or that one should protect a full night (about seven hours or more) rather than trade sleep for work or study.",
+   "support": [
+    194,
+    256,
+    344,
+    369,
+    381,
+    495,
+    689,
+    1225,
+    1362,
+    1399,
+    1410,
+    1457,
+    1873,
+    302,
+    708,
+    1782
+   ],
+   "against": [
+    1705,
+    404
+   ],
+   "generic": false,
+   "id": "F1",
+   "support_checked": [
+    194,
+    256,
+    302,
+    344,
+    369,
+    381,
+    495,
+    689,
+    708,
+    1225,
+    1362,
+    1399,
+    1410,
+    1457,
+    1782,
+    1873
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 13,
+    "partly": 3
+   },
+   "authors": 10,
+   "questions": 16,
+   "top_author": [
+    "Andrew Ferebee",
+    7
+   ],
+   "top_author_share": 0.44,
+   "in_field": 0,
+   "claim_types": {
+    "anecdote": 6,
+    "empirical": 15,
+    "values": 19
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Small daily actions compound over years",
+   "statement": "Lasting change comes from small actions or improvements repeated daily or weekly, which compound; attempts to transform in a week or a month fail, and several answers put the horizon at one to two years. The arithmetic offered is loose (e.g. 1% a day stated as 365% or 3800% a year).",
+   "rule": "Supports if the claim says small repeated (daily/weekly) actions or improvements accumulate or compound into large change, or that real change needs consistent effort over a long period rather than a quick transformation.",
+   "support": [
+    132,
+    205,
+    563,
+    784,
+    945,
+    1046,
+    1343,
+    1367,
+    1399,
+    1536,
+    1770,
+    1798,
+    1857,
+    1890
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F2",
+   "support_checked": [
+    132,
+    205,
+    563,
+    784,
+    945,
+    1046,
+    1343,
+    1367,
+    1399,
+    1536,
+    1770,
+    1798,
+    1857,
+    1890
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 14
+   },
+   "authors": 8,
+   "questions": 14,
+   "top_author": [
+    "Andrew Ferebee",
+    4
+   ],
+   "top_author_share": 0.29,
+   "in_field": 3,
+   "claim_types": {
+    "empirical": 6,
+    "values": 23,
+    "anecdote": 7
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "categories": [
+    "self-improvement",
+    "education"
+   ],
+   "title": "Redesign environment instead of using willpower",
+   "statement": "Changing surroundings and removing distraction sources (phone out of sight, deleting addictive apps, quitting social media and messaging apps, working away from home, studying from a physical book rather than online sources) works better than relying on willpower and can turn study results around; one answer adds that cutting high-stimulation distractions makes ordinary work feel more rewarding.",
+   "rule": "Supports if the claim says changing your surroundings or removing/hiding distraction or gratification sources (phone, apps, social media, online sources, high-stimulation content) helps focus, study results or habits, or beats relying on willpower.",
+   "support": [
+    132,
+    327,
+    812,
+    1073,
+    512,
+    1300,
+    1489,
+    1721,
+    1454,
+    1743,
+    473,
+    1379,
+    1755
+   ],
+   "against": [
+    995
+   ],
+   "generic": false,
+   "id": "F3",
+   "support_checked": [
+    132,
+    327,
+    473,
+    512,
+    812,
+    1073,
+    1300,
+    1379,
+    1454,
+    1489,
+    1721,
+    1743,
+    1755
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 12,
+    "partly": 1
+   },
+   "authors": 12,
+   "questions": 13,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.15,
+   "in_field": 3,
+   "claim_types": {
+    "empirical": 7,
+    "values": 17,
+    "anecdote": 6
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Single-task; interruptions carry long recovery costs",
+   "statement": "The mind attends to one thing at a time, multitasking trains it to be distracted, and an interruption costs over 20 minutes to recover from, so results (skill growth, wealth, deep work) come from sustained full concentration on one task.",
+   "rule": "Supports if the claim says sustained attention on a single task produces better results, or that multitasking, interruptions or distraction degrade concentration or practice.",
+   "support": [
+    498,
+    1073,
+    495,
+    1453,
+    1721
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F4",
+   "support_checked": [
+    495,
+    498,
+    1073,
+    1453,
+    1721
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 4
+   },
+   "authors": 5,
+   "questions": 4,
+   "top_author": [
+    "Rafael Eliassen",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 9,
+    "values": 1,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Motivational content substitutes for action",
+   "statement": "Motivation from videos and similar content gives a brief lift that fades and can become procrastination that keeps people stuck for years; durable drive comes from a strong, personally meaningful reason or purpose instead. Two of the answers respond to the same question (q1484).",
+   "rule": "Supports if the claim says external motivation (motivational videos, content, seeking inspiration) fades, changes nothing without action, acts as procrastination, or is unnecessary given a strong personal purpose.",
+   "support": [
+    65,
+    1395,
+    1853,
+    1889,
+    1899,
+    1639,
+    1640
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F5",
+   "support_checked": [
+    65,
+    1395,
+    1639,
+    1640,
+    1853,
+    1889,
+    1899
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 7
+   },
+   "authors": 7,
+   "questions": 6,
+   "top_author": [
+    "Rabiya",
+    1
+   ],
+   "top_author_share": 0.14,
+   "in_field": 0,
+   "claim_types": {
+    "values": 8,
+    "empirical": 1,
+    "anecdote": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Knowledge only pays when applied",
+   "statement": "Books, education and information only point the way; benefit comes from acting on a few ideas, so retaining a small fraction of a book is enough if you apply it.",
+   "rule": "Supports if the claim says learning, education or information yields results only when applied or acted upon.",
+   "support": [
+    689,
+    1193,
+    599,
+    647
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F6",
+   "support_checked": [
+    599,
+    647,
+    689,
+    1193
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "James Altucher",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 2,
+   "claim_types": {
+    "anecdote": 1,
+    "values": 5,
+    "empirical": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Act now rather than wait",
+   "statement": "Progress starts with acting, even imperfectly, rather than intending, announcing, waiting for ideal conditions or seeking inspiration; perfectionism is named as what stops people starting.",
+   "rule": "Supports if the claim says to take action now (even imperfectly or starting small) instead of waiting, intending, dreaming or seeking ideal conditions.",
+   "support": [
+    508,
+    509,
+    1204,
+    382,
+    258,
+    1768,
+    1691,
+    1639,
+    1889,
+    1290
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F7",
+   "support_checked": [
+    258,
+    382,
+    508,
+    509,
+    1204,
+    1290,
+    1639,
+    1691,
+    1768,
+    1889
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 10
+   },
+   "authors": 9,
+   "questions": 10,
+   "top_author": [
+    "Flavian Mwasi",
+    2
+   ],
+   "top_author_share": 0.2,
+   "in_field": 0,
+   "claim_types": {
+    "anecdote": 4,
+    "values": 14
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Compare with your past self",
+   "statement": "Comparing yourself with others misleads because you see only their current position and not their path, and it causes suffering whether the comparison flatters you or not; measure against your own past instead.",
+   "rule": "Supports if the claim says comparing yourself with other people is misleading or causes unhappiness, or that you should measure against your own past.",
+   "support": [
+    313,
+    563,
+    838,
+    1205,
+    1407
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F8",
+   "support_checked": [
+    313,
+    563,
+    838,
+    1205,
+    1407
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Keshav Yadav \ud83c\uddee\ud83c\uddf3",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "values": 11,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "categories": [
+    "self-improvement",
+    "money"
+   ],
+   "title": "Save and invest first, spend what remains",
+   "statement": "Set aside a fixed share of income from the very first paycheck, before spending (for example by automating it or scheduling SIP instalments early in the month), because saving whatever is left over fails: the habit never forms and lifestyle expands to absorb income. Avoid status spending and consumer debt; several answers add that cash saving alone loses to inflation, so savings must be invested, and one says savings are also for seizing opportunities, not only emergencies.",
+   "rule": "Supports if the claim advises saving or investing a share of income early, regularly or before spending (automated or scheduled rather than from leftovers), or says wealth comes from what is kept and invested rather than what is earned or held in cash.",
+   "support": [
+    272,
+    1382,
+    1409,
+    503,
+    1346,
+    369,
+    205,
+    6,
+    1395,
+    206,
+    589,
+    360,
+    1241,
+    1418,
+    1533
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F9",
+   "support_checked": [
+    6,
+    205,
+    206,
+    272,
+    360,
+    369,
+    503,
+    589,
+    1241,
+    1346,
+    1382,
+    1395,
+    1409,
+    1418,
+    1533
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 3,
+    "supports": 12
+   },
+   "authors": 12,
+   "questions": 14,
+   "top_author": [
+    "Andrew Ferebee",
+    3
+   ],
+   "top_author_share": 0.2,
+   "in_field": 4,
+   "claim_types": {
+    "empirical": 7,
+    "anecdote": 2,
+    "values": 34
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "categories": [
+    "self-improvement",
+    "education"
+   ],
+   "title": "Spend time with people ahead of you",
+   "statement": "The people you spend time with shape your beliefs, standards and growth; people more capable than you speed growth by raising your standard (like drafting behind a faster swimmer), holding you accountable and keeping you humble, while a single toxic relationship can wreck opportunities. The limit: comparing yourself with such peers, rather than with your own past, can erode confidence.",
+   "rule": "Supports if the claim says your companions shape your outlook or growth, so you should spend time with supportive, smarter or more advanced people or choose the hardest environment available, or that a toxic relationship damages your prospects.",
+   "support": [
+    258,
+    647,
+    1245,
+    1370,
+    1798,
+    169,
+    208,
+    278,
+    1633,
+    1774
+   ],
+   "against": [
+    1830,
+    1907
+   ],
+   "generic": false,
+   "id": "F10",
+   "support_checked": [
+    169,
+    208,
+    258,
+    278,
+    647,
+    1245,
+    1370,
+    1633,
+    1774,
+    1798
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 9,
+    "partly": 1
+   },
+   "authors": 10,
+   "questions": 10,
+   "top_author": [
+    "Sean Kernan",
+    1
+   ],
+   "top_author_share": 0.1,
+   "in_field": 5,
+   "claim_types": {
+    "values": 11,
+    "anecdote": 10,
+    "empirical": 1
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Regular moderate exercise, not intense bursts",
+   "statement": "Steady, daily exercise matters more than occasional intense sessions, and about 30 minutes (brisk walking or resistance training) is enough; benefits claimed include long-term muscle and back health, mental clarity and mood, and pulling other good habits into place. People short on time should exercise more, not less.",
+   "rule": "Supports if the claim recommends regular or daily exercise or movement, or says modest regular sessions suffice or deliver physical, mental or habit benefits.",
+   "support": [
+    79,
+    80,
+    382,
+    452,
+    1382,
+    1798,
+    344,
+    1223,
+    337,
+    812,
+    573
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F11",
+   "support_checked": [
+    79,
+    80,
+    337,
+    344,
+    382,
+    452,
+    573,
+    812,
+    1223,
+    1382,
+    1798
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 9,
+    "partly": 2
+   },
+   "authors": 9,
+   "questions": 11,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.18,
+   "in_field": 3,
+   "claim_types": {
+    "values": 21,
+    "empirical": 7,
+    "anecdote": 4
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Meditation helps; start very short",
+   "statement": "Meditation is credited with lowering stress and improving sleep, focus and mood by training attention, which is harder than it looks; very short two-minute sessions make the practice more likely to stick.",
+   "rule": "Supports if the claim says meditation improves stress, sleep, focus, mood or attention, or gives a way to sustain a meditation practice.",
+   "support": [
+    337,
+    381,
+    404,
+    524,
+    918,
+    1721
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F12",
+   "support_checked": [
+    337,
+    381,
+    404,
+    524,
+    918,
+    1721
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4,
+    "partly": 2
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "Micha\u0142 Stawicki",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 2,
+   "claim_types": {
+    "anecdote": 5,
+    "values": 4,
+    "empirical": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Books distil others' experience cheaply",
+   "statement": "Books act as cheap mentors that distil years of an author's experience and supply ideas to connect, which news does not; reading volume is said to correlate with output and success.",
+   "rule": "Supports if the claim says reading books is a high-value habit because it gives access to others' knowledge, ideas or experience, or that reading correlates with achievement.",
+   "support": [
+    100,
+    440,
+    604,
+    784,
+    1343,
+    855,
+    1205,
+    1114,
+    1460,
+    1906
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F13",
+   "support_checked": [
+    100,
+    440,
+    604,
+    784,
+    855,
+    1114,
+    1205,
+    1343,
+    1460,
+    1906
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 7,
+    "partly": 3
+   },
+   "authors": 8,
+   "questions": 10,
+   "top_author": [
+    "James Altucher",
+    3
+   ],
+   "top_author_share": 0.3,
+   "in_field": 3,
+   "claim_types": {
+    "values": 15,
+    "empirical": 5,
+    "anecdote": 2
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Do the highest-impact task first",
+   "statement": "Because most results come from a small share of inputs and mental energy peaks a few hours after waking, put the most important task first and automate, delegate or skip the rest. Three of the five answers respond to the same question (q738).",
+   "rule": "Supports if the claim advises concentrating on the most important or highest-impact work, done first or early in the day.",
+   "support": [
+    813,
+    1225,
+    1223,
+    1526,
+    1831
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F14",
+   "support_checked": [
+    813,
+    1223,
+    1225,
+    1526,
+    1831
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5
+   },
+   "authors": 5,
+   "questions": 3,
+   "top_author": [
+    "Dawn Amber",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 3,
+    "values": 9
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "categories": [
+    "self-improvement",
+    "stories"
+   ],
+   "title": "Happiness comes from within, not wealth",
+   "statement": "Unhappiness comes from your thoughts and expectations about a situation rather than the situation, so milestones and wealth do not deliver contentment: money buys things but not happiness or freedom from problems, people redefine problems as life improves, and nothing material survives death. Resetting expectations or choosing focus is the faster lever. Niklas G\u00f6ke adds that chasing wealth is only worthwhile if the process itself is enjoyable, since wealth magnifies the person you already are.",
+   "rule": "Supports if the claim says happiness or unhappiness comes from your thoughts, focus, choice or expectations rather than external circumstances or achievements, or that wealth or income does not by itself bring happiness, meaning or a changed self.",
+   "support": [
+    382,
+    642,
+    1370,
+    1428,
+    441,
+    20,
+    690,
+    1058,
+    1414,
+    1609,
+    1738
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F15",
+   "support_checked": [
+    20,
+    382,
+    441,
+    642,
+    690,
+    1058,
+    1370,
+    1414,
+    1428,
+    1609,
+    1738
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 3,
+    "supports": 8
+   },
+   "authors": 10,
+   "questions": 11,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.18,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 2,
+    "values": 15,
+    "anecdote": 8
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Tight deadlines cut procrastination",
+   "statement": "Work expands to fill the time allowed and feeling that plenty of time remains breeds delay, so a short or looming deadline compresses work and removes distraction.",
+   "rule": "Supports if the claim says ample time breeds delay or that a tight or near deadline reduces procrastination.",
+   "support": [
+    648,
+    1853,
+    1706
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F16",
+   "support_checked": [
+    648,
+    1706,
+    1853
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Parinay Kumar",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 3,
+    "values": 2,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Shrink the first step to start",
+   "statement": "Procrastination is avoidance of the pain of starting, so shrinking the first step or session (a two-minute meditation, a short timed work block, one small daily action) makes starting and sticking easier.",
+   "rule": "Supports if the claim says making the first step, session or daily action very small or short makes it easier to start or to stick with.",
+   "support": [
+    327,
+    337,
+    573,
+    1890
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F17",
+   "support_checked": [
+    327,
+    337,
+    573,
+    1890
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Andrew Ferebee",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 2,
+    "values": 9,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Practise discomfort to build tolerance",
+   "statement": "Deliberately taking on discomfort, such as cold showers, practising rejection, facing fears or keeping a routine on bad days, makes ordinary difficulties feel easier; cold showers are valued for this tolerance rather than physical benefits.",
+   "rule": "Supports if the claim says deliberately exposing yourself to discomfort, hardship, rejection or fear builds tolerance or resilience.",
+   "support": [
+    1370,
+    1422,
+    1410,
+    1039,
+    778,
+    1540
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F18",
+   "support_checked": [
+    778,
+    1039,
+    1370,
+    1410,
+    1422,
+    1540
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 5
+   },
+   "authors": 5,
+   "questions": 6,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "values": 7,
+    "anecdote": 7
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Accept failure rather than fear it",
+   "statement": "Failure is part of success and large successes need freedom to fail; others notice your failures less than you do, and a failure can redirect you somewhere better.",
+   "rule": "Supports if the claim says failure should be accepted, moved past or treated as part of success rather than feared.",
+   "support": [
+    167,
+    1235,
+    1211,
+    95
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F19",
+   "support_checked": [
+    95,
+    167,
+    1211,
+    1235
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "partly": 1
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Riya Jindal",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 0,
+   "claim_types": {
+    "values": 6,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Emotional and people skills drive success",
+   "statement": "Emotional intelligence and handling people matter as much as or more than IQ, since most job success involves dealing with people and those ruled by their emotions progress less.",
+   "rule": "Supports if the claim says emotional intelligence, emotional control or people skills matter as much as or more than intellect for success.",
+   "support": [
+    248,
+    484,
+    1132,
+    578
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F20",
+   "support_checked": [
+    248,
+    484,
+    578,
+    1132
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "partly": 1
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Heath Weaver",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 0,
+   "claim_types": {
+    "values": 8,
+    "empirical": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "categories": [
+    "self-improvement",
+    "career"
+   ],
+   "title": "Build skill first; passion follows",
+   "statement": "Build a skill people will pay for before chasing passion: it is the route to financial security, and people often come to love work because they became good at it, so staying with a field through hurdles builds mastery and opens doors while those who quit at the first problems keep searching. One answer disagrees, saying people who program mainly for money fail because debugging is unbearable without genuine enjoyment.",
+   "rule": "Supports if the claim says building a marketable or valued skill is the basis of security or a comfortable life or should come before pursuing passion, or that competence built through persistence produces enjoyment or opportunities rather than passion being found in advance.",
+   "support": [
+    79,
+    80,
+    604,
+    691,
+    12,
+    309,
+    803
+   ],
+   "against": [
+    1106
+   ],
+   "generic": false,
+   "id": "F21",
+   "support_checked": [
+    12,
+    79,
+    80,
+    309,
+    604,
+    691,
+    803
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 2,
+    "supports": 5
+   },
+   "authors": 7,
+   "questions": 7,
+   "top_author": [
+    "Kiran Kumar",
+    1
+   ],
+   "top_author_share": 0.14,
+   "in_field": 1,
+   "claim_types": {
+    "values": 8,
+    "anecdote": 6,
+    "empirical": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Others' routines may not fit you",
+   "statement": "Methods and habits that worked for high achievers or gurus (such as 5 a.m. waking) may not transfer to someone with different abilities, and rare outlier stories should not guide major choices; successful people's sleep alone varies from 3 to 11 hours.",
+   "rule": "Supports if the claim says advice, routines or outcomes from successful people or outliers may not apply to you.",
+   "support": [
+    36,
+    1422,
+    303,
+    1705
+   ],
+   "against": [
+    505
+   ],
+   "generic": false,
+   "id": "F22",
+   "support_checked": [
+    36,
+    303,
+    1422,
+    1705
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 4,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.5,
+   "in_field": 0,
+   "claim_types": {
+    "values": 5,
+    "empirical": 1,
+    "anecdote": 6
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Decide what to do in advance",
+   "statement": "Deciding ahead of time what you will do, separately from doing it, removes the in-the-moment deliberation that causes discipline lapses.",
+   "rule": "Supports if the claim says to plan or decide tasks before the time of doing them (e.g. the night before or in a separate planning step).",
+   "support": [
+    778,
+    1225,
+    1831
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F23",
+   "support_checked": [
+    778,
+    1225,
+    1831
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Swanand Kadam",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "values": 6,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Write things down to unload worry",
+   "statement": "Putting tasks, worries or small trackable things on paper rather than holding them in your head saves mental effort and eases worry or overwhelm.",
+   "rule": "Supports if the claim says writing down or tracking tasks, worries or thoughts reduces mental load, worry or overwhelm.",
+   "support": [
+    337,
+    617,
+    119
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F24",
+   "support_checked": [
+    119,
+    337,
+    617
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Sachidu Maleesha",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 3,
+    "anecdote": 1,
+    "values": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "stories",
+   "categories": [
+    "stories",
+    "self-improvement"
+   ],
+   "title": "Time is finite, so act now",
+   "statement": "Time spent cannot be recovered and life is short and uncertain, so wasting time is wasting life; pursue what you want and value present moments with people now rather than deferring. Making finite time concrete (a grid of months, awareness of mortality) pushes action, and old people mostly regret what they did not do.",
+   "rule": "Supports if the claim says time or life is finite, unrecoverable or uncertain, so it should not be wasted, or urges acting on what you want or valuing the present now rather than deferring.",
+   "support": [
+    634,
+    1526,
+    1889,
+    880,
+    1177,
+    1334,
+    1373,
+    1448,
+    1593
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F25",
+   "support_checked": [
+    634,
+    880,
+    1177,
+    1334,
+    1373,
+    1448,
+    1526,
+    1593,
+    1889
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 8,
+    "partly": 1
+   },
+   "authors": 9,
+   "questions": 9,
+   "top_author": [
+    "Angel Santiago",
+    1
+   ],
+   "top_author_share": 0.11,
+   "in_field": 0,
+   "claim_types": {
+    "values": 11,
+    "anecdote": 3,
+    "empirical": 1
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Trade short-term pleasure for long-term success",
+   "statement": "Lasting success needs discipline and acceptance of effort, delay and cost, and many people knowingly give it up for pleasure today.",
+   "rule": "Supports if the claim says long-term success requires forgoing instant or short-term gratification or cheap, fast options.",
+   "support": [
+    272,
+    1489,
+    1245,
+    1363
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F26",
+   "support_checked": [
+    272,
+    1245,
+    1363,
+    1489
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Flavian Mwasi",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 2,
+   "claim_types": {
+    "values": 10
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "You, not external factors, are the obstacle",
+   "statement": "Your own conduct, persistence and learning, not rivals, luck or conditions, are what decide progress, so correct yourself rather than blame others.",
+   "rule": "Supports if the claim says you yourself, rather than other people, luck or external conditions, are the main obstacle or determinant of success.",
+   "support": [
+    4,
+    658,
+    1276,
+    1731
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F27",
+   "support_checked": [
+    4,
+    658,
+    1276,
+    1731
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Elizabeth Collins",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 0,
+   "claim_types": {
+    "values": 6
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Most people don't try, so effort differentiates",
+   "statement": "Because most people do not truly try or do the opposite of what works, simply doing what others will not (sticking to a schedule, over-delivering) puts a serious person against a small minority.",
+   "rule": "Supports if the claim says most people do not do some effortful thing, so doing it sets you apart.",
+   "support": [
+    452,
+    736,
+    1328,
+    1536
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F28",
+   "support_checked": [
+    452,
+    736,
+    1328,
+    1536
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Andrei \u0162aga",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 0,
+   "claim_types": {
+    "values": 6,
+    "empirical": 1,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "categories": [
+    "psychology",
+    "self-improvement",
+    "career"
+   ],
+   "title": "Listen more than you talk",
+   "statement": "Speaking less and listening or thinking more marks wiser and more successful people. Because people are most interested in themselves, talking less than the other person (one answer suggests roughly 60/40) and asking open questions about them makes you more liked, and at work asking for advice and being interested rather than interesting wins over colleagues, customers and assessors, while showing off your intelligence makes people avoid you.",
+   "rule": "Supports if the claim advises speaking less in favour of listening or thinking, getting others to talk about themselves through open questions, or showing interest in others rather than dominating or showing off, as a way to be wiser, liked or favoured.",
+   "support": [
+    855,
+    1460,
+    1235,
+    530,
+    585,
+    638,
+    1089,
+    1368,
+    1403,
+    162,
+    259,
+    709
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F29",
+   "support_checked": [
+    162,
+    259,
+    530,
+    585,
+    638,
+    709,
+    855,
+    1089,
+    1235,
+    1368,
+    1403,
+    1460
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 10,
+    "partly": 2
+   },
+   "authors": 12,
+   "questions": 12,
+   "top_author": [
+    "Ria Rodriques",
+    1
+   ],
+   "top_author_share": 0.08,
+   "in_field": 0,
+   "claim_types": {
+    "values": 24,
+    "empirical": 4,
+    "anecdote": 1
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "self-improvement",
+   "title": "Don't hang happiness on others",
+   "statement": "Depending on other people's approval, behaviour or expectations for your happiness or self-worth leads to hurt and regret.",
+   "rule": "Supports if the claim says relying on others' approval, expectations or behaviour for happiness, self-worth or life choices leads to hurt, unhappiness or regret.",
+   "support": [
+    441,
+    617,
+    1343,
+    1362
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F30",
+   "support_checked": [
+    441,
+    617,
+    1343,
+    1362
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Sachin Jha",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 1,
+   "claim_types": {
+    "values": 7,
+    "anecdote": 2,
+    "empirical": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "tech",
+   "title": "Free products collect data for advertising",
+   "statement": "Google's and WhatsApp/Facebook's free products exist to gather user data that is monetised through targeted advertising, which is the real business rather than search or messaging.",
+   "rule": "Supports if the claim says a tech company's free products or acquisitions serve to collect user data for advertising revenue.",
+   "support": [
+    1196,
+    1236,
+    729,
+    632
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F31",
+   "support_checked": [
+    632,
+    729,
+    1196,
+    1236
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 3
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Rana Ashish",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 6,
+    "anecdote": 1,
+    "values": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "tech",
+   "title": "Online data persists, so guard privacy",
+   "statement": "What you post or store online is recorded and can be extracted or used against you later (unencrypted cloud backups, leaked ID numbers), so real privacy is largely illusory and 'nothing to hide' is no defence.",
+   "rule": "Supports if the claim says personal information online is recorded, persists or can be misused, so it should be protected or privacy is illusory.",
+   "support": [
+    1165,
+    1665,
+    1572,
+    1236,
+    632
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F32",
+   "support_checked": [
+    632,
+    1165,
+    1236,
+    1572,
+    1665
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Rana Ashish",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 3,
+    "anecdote": 1,
+    "values": 4
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "tech",
+   "title": "Algorithms and data structures first",
+   "statement": "Solid algorithms and data structures, learned in graded order, should come before development, machine learning or side projects when preparing for top tech company interviews.",
+   "rule": "Supports if the claim says algorithms, data structures or competitive programming are essential or should be prioritised in learning or interview preparation.",
+   "support": [
+    356,
+    750,
+    607,
+    909,
+    1092
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F33",
+   "support_checked": [
+    356,
+    607,
+    750,
+    909,
+    1092
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "partly": 2
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Jyotsna Tiwary",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 5,
+   "claim_types": {
+    "empirical": 1,
+    "values": 9,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "career",
+   "categories": [
+    "career",
+    "tech",
+    "education"
+   ],
+   "title": "Practised skill beats credentials and pedigree",
+   "statement": "Competence, especially as a developer or engineer, comes from sustained hands-on practice (one answer says around 5000 hours over college) and solid fundamentals rather than a degree, bootcamp, memorisation or the college's name; rankings measure size and infrastructure, and elite institutes mainly select talent rather than create it. Dissenters note that prestige, top colleges and grades still change how others treat you and make opportunities easier.",
+   "rule": "Supports if the claim says competence or success rests on the individual's own practised skill, fundamentals, work or creations rather than college rank, prestige, degrees, bootcamps or other credentials.",
+   "support": [
+    274,
+    687,
+    280,
+    356,
+    195,
+    294,
+    316,
+    531,
+    293,
+    354,
+    1772
+   ],
+   "against": [
+    133,
+    571,
+    208
+   ],
+   "generic": false,
+   "id": "F34",
+   "support_checked": [
+    195,
+    274,
+    280,
+    293,
+    294,
+    316,
+    354,
+    356,
+    531,
+    687,
+    1772
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 5,
+    "supports": 6
+   },
+   "authors": 10,
+   "questions": 11,
+   "top_author": [
+    "Dr. Balaji Viswanathan",
+    2
+   ],
+   "top_author_share": 0.18,
+   "in_field": 9,
+   "claim_types": {
+    "values": 19,
+    "anecdote": 1,
+    "empirical": 7
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "science",
+   "title": "Relativistic time effects are measurable",
+   "statement": "General relativity's effects on time are real and have been measured on and near Earth, in GPS satellite clocks and in the Pound-Rebka tower experiment, because physics acts on space and time themselves. In everyday regimes the effect is tiny (about one part in a billion for a falling ball), which is why the simpler Newtonian theory is still used there.",
+   "rule": "Supports if the claim says relativistic effects on space or time are physically real, gives a measurement of them, or quantifies how small they are in everyday conditions.",
+   "support": [
+    814,
+    865,
+    1124,
+    1801
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F35",
+   "support_checked": [
+    814,
+    865,
+    1801
+   ],
+   "dropped": [
+    1124
+   ],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "no": 1
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Jon Therkildsen",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 5
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "science",
+   "title": "Intuition is tuned to human scales",
+   "statement": "Human intuition was shaped by evolution for everyday, human-scale phenomena, so it becomes unreliable deep in a scientific field or in extreme physical regimes. At everyday scales the more exotic theories give practically the same answers as simple ones, so nothing in ordinary experience corrects the intuition. Two of the three authors answer the same question (q46).",
+   "rule": "Supports if the claim says that intuition or theories based on everyday human-scale experience work only at that scale and fail or diverge outside it.",
+   "support": [
+    46,
+    67,
+    1801
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F36",
+   "support_checked": [
+    46,
+    67
+   ],
+   "dropped": [
+    1801
+   ],
+   "unlabelled": [],
+   "labels": {
+    "supports": 2,
+    "no": 1
+   },
+   "authors": 2,
+   "questions": 1,
+   "top_author": [
+    "Franklin Veaux",
+    1
+   ],
+   "top_author_share": 0.5,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 3
+   },
+   "strength": "weak"
+  },
+  {
+   "category": "science",
+   "title": "Puzzles yield to a simple core",
+   "statement": "Problems that look as if they need heavy computation, such as summing an infinite series or solving catenary equations, are often solved by one observation once irrelevant details are stripped away (for example, multiply speed by elapsed time). Interviewers value this kind of thinking-first approach over launching straight into equations.",
+   "rule": "Supports if the claim says a seemingly complex problem is solved by a simple observation instead of heavy calculation, or that one should look for that simple core before computing.",
+   "support": [
+    619,
+    1338,
+    1359
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F37",
+   "support_checked": [
+    619,
+    1338,
+    1359
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Andrei \u0162aga",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 3,
+    "anecdote": 1,
+    "values": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "science",
+   "title": "The Sun and Jupiter are not fires",
+   "statement": "Astronomical bodies cannot be ignited or put out like an ordinary fire: the Sun runs on nuclear fusion rather than oxygen-dependent burning and is so large that all Earth's water is negligible against it, and Jupiter's hydrogen cannot burn because its atmosphere lacks oxygen.",
+   "rule": "Supports if the claim says a star or gas giant cannot be lit or extinguished like a chemical fire, because of its energy source, lack of oxygen, or scale.",
+   "support": [
+    732,
+    914,
+    1119
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F38",
+   "support_checked": [
+    732,
+    914,
+    1119
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Brandon R.",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 2,
+   "claim_types": {
+    "empirical": 4
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Explaining material reveals what you understand",
+   "statement": "Explaining or teaching a concept to someone else, even an empty chair, is both the best way to learn it and the test of whether you understand it, because the attempt exposes gaps in your own understanding.",
+   "rule": "Supports if the claim says teaching or explaining material to others helps you learn it or tests whether you understand it.",
+   "support": [
+    302,
+    681,
+    1864
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F39",
+   "support_checked": [
+    302,
+    681,
+    1864
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Rohith Yadav",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 2,
+    "values": 6,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Test yourself and analyse your mistakes",
+   "statement": "Instead of rereading, students should actively test themselves (a practice exam taken cold before studying, problem sets, previous years' papers, labelling diagrams from memory, writing material out) and analyse the results, because this shows what they actually know, where to focus, and stops repeated mistakes.",
+   "rule": "Supports if the claim recommends self-testing (practice papers, problem sets, recall from memory, rewriting) or analysing and recording one's own mistakes as a study method.",
+   "support": [
+    275,
+    473,
+    681,
+    1224,
+    1702,
+    1864
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F40",
+   "support_checked": [
+    275,
+    473,
+    681,
+    1224,
+    1702,
+    1864
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6
+   },
+   "authors": 6,
+   "questions": 5,
+   "top_author": [
+    "Dr. Sargam Yadav",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 4,
+   "claim_types": {
+    "values": 12,
+    "anecdote": 4,
+    "empirical": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Short engaged sessions beat long hours",
+   "statement": "Efficient allocation of study time matters more than raw hours. Concentration cannot be sustained indefinitely and long hours can substitute for actual thinking, so shorter, engaged sessions with breaks (for example 50 minutes on, 10 off) work better, and relaxing attention lets the brain make connections on stuck problems.",
+   "rule": "Supports if the claim says shorter or broken-up study sessions, breaks, or efficient use of time beat long continuous hours.",
+   "support": [
+    299,
+    473,
+    681,
+    912
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F41",
+   "support_checked": [
+    299,
+    473,
+    681,
+    912
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 3
+   },
+   "authors": 4,
+   "questions": 3,
+   "top_author": [
+    "Dr. Pranabesh Chakraborty",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 3,
+   "claim_types": {
+    "empirical": 2,
+    "values": 7,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Equating worth with marks harms students",
+   "statement": "When parents, schools and coaching centres treat marks and ranks as the measure of a student's worth or knowledge, students learn self-hatred and hopelessness, publicly posted rank lists drive depression and suicide, teachers reward formula substitution over understanding, and enjoyment is postponed to a next milestone that never ends. One author cautions that rote-learned material can prove valuable, so criticism of the system may be wrong.",
+   "rule": "Supports if the claim says that treating marks, ranks or milestones as the measure of a student damages their wellbeing or learning.",
+   "support": [
+    576,
+    708,
+    1537,
+    1578,
+    1757
+   ],
+   "against": [
+    1341
+   ],
+   "generic": false,
+   "id": "F42",
+   "support_checked": [
+    576,
+    708,
+    1537,
+    1578,
+    1757
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4,
+    "partly": 1
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Anshul Agarwal",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 2,
+   "claim_types": {
+    "values": 4,
+    "anecdote": 3,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Strong JEE results without two-year grind",
+   "statement": "A strong JEE result does not require two years of relentless full-syllabus preparation: students who started late (around November, or four months out) or barely qualified for Advanced report top ranks, and mastering a small set of high-yield chapters or about half the syllabus can be viable. Most of the support is anecdote, and one author limits it to strong students.",
+   "rule": "Supports if the claim says a good JEE result is reachable after a late start or with selective rather than complete syllabus coverage.",
+   "support": [
+    363,
+    526,
+    752,
+    1224,
+    1594,
+    1807
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F43",
+   "support_checked": [
+    363,
+    526,
+    752,
+    1224,
+    1594,
+    1807
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "Aniket Singh",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 4,
+   "claim_types": {
+    "values": 4,
+    "anecdote": 7
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Make your own concrete study plan",
+   "statement": "Students should write a concrete plan of their own, set aside time each week to plan, and act on it immediately, adjusting it as they go; plans made by other people are not worth following. One author counters that failing to keep a timetable is not necessarily harmful because timetables rarely survive practice.",
+   "rule": "Supports if the claim recommends writing or regularly making one's own concrete study plan or schedule.",
+   "support": [
+    402,
+    706,
+    1224
+   ],
+   "against": [
+    1599
+   ],
+   "generic": true,
+   "id": "F44",
+   "support_checked": [
+    402,
+    706,
+    1224
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Ayush Chauhan",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "anecdote": 3,
+    "values": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Effort counts above talent and outcome",
+   "statement": "Sustained effort and work ethic are presented as what matters most: talent without effort loses to hard work, work ethic is the one asset circumstances cannot take away, and the journey of effort matters more than the result.",
+   "rule": "Supports if the claim values effort or work ethic above talent, circumstances or outcome.",
+   "support": [
+    1619,
+    1775,
+    1865
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F45",
+   "support_checked": [
+    1619,
+    1775,
+    1865
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Yuvraj Gagneja",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 2,
+   "claim_types": {
+    "values": 1,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Selective exams are a gamble",
+   "statement": "Highly selective outcomes such as UPSC selection, top-university admission and IIT branch change depend substantially on luck because so few succeed (a few thousand UPSC officers a year, 6-10% admission rates), so aspirants should not rely on them and should set a time limit up front for high-risk exams.",
+   "rule": "Supports if the claim says the outcome of a highly selective exam, admission or branch change is uncertain or luck-dependent, or that one should limit how much one stakes on it.",
+   "support": [
+    9,
+    39,
+    208,
+    350,
+    989
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F46",
+   "support_checked": [
+    9,
+    39,
+    208,
+    350,
+    989
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Ayussh Sanghi",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 5,
+   "claim_types": {
+    "values": 5,
+    "anecdote": 2,
+    "empirical": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "education",
+   "title": "Common English usages that are wrong",
+   "statement": "Several authors list specific everyday English usages, many common in Indian English, that depart from standard usage: 'married with', 'please revert', 'discuss about', 'out of station', 'dance on a song', 'looking forward to meet', misuse of 'literally' and 'steep learning curve', and mispronunciations of words and brand names. Some give the grammatical reason, such as 'to' being a preposition that takes a gerund.",
+   "rule": "Supports if the claim identifies a specific common English word use, idiom or pronunciation as incorrect or inverted relative to standard usage.",
+   "support": [
+    665,
+    844,
+    881,
+    986,
+    1270,
+    1316,
+    1376,
+    1704
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F47",
+   "support_checked": [
+    665,
+    844,
+    881,
+    986,
+    1270,
+    1316,
+    1376,
+    1704
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 7,
+    "partly": 1
+   },
+   "authors": 8,
+   "questions": 6,
+   "top_author": [
+    "Parmveer Singh Sandhu",
+    1
+   ],
+   "top_author_share": 0.12,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 15
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "education",
+   "title": "Stick to standard basic books",
+   "statement": "Preparation should rest on a small set of standard, basic books (NCERT for JEE, Spectrum for modern Indian history) and start from a simpler book rather than the hardest one; piling up multiple coaching materials hurts. The limit, from one of the supporting authors: UPSC optional subjects need deeper study than any single book offers.",
+   "rule": "Supports if the claim recommends relying on a few standard or basic texts, or starting with a simpler book, instead of many or harder sources.",
+   "support": [
+    262,
+    1599,
+    1702,
+    1864
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F48",
+   "support_checked": [
+    262,
+    1599,
+    1702,
+    1864
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Arpit Sharma",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 2,
+   "claim_types": {
+    "values": 4,
+    "anecdote": 3,
+    "empirical": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "health",
+   "title": "Warning signs need prompt medical attention",
+   "statement": "Specific signs warrant acting at once rather than waiting: unexplained pain lasting more than about a day, a suspicious mole, yellow skin or eyes, jaw pain on exertion (a cardiac sign), a patient saying they feel they will die, and tiredness or wooziness indoors (possible carbon monoxide). Delay turns treatable problems into long recoveries or fatal ones, because early treatment is faster and better.",
+   "rule": "Supports if the claim says a particular physical symptom, warning sign or injury should be acted on or medically assessed promptly, or that delaying care worsens the outcome.",
+   "support": [
+    83,
+    145,
+    239,
+    307,
+    666,
+    1120,
+    1219
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F49",
+   "support_checked": [
+    83,
+    145,
+    239,
+    307,
+    666,
+    1120,
+    1219
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6,
+    "partly": 1
+   },
+   "authors": 7,
+   "questions": 7,
+   "top_author": [
+    "Rumi",
+    1
+   ],
+   "top_author_share": 0.14,
+   "in_field": 4,
+   "claim_types": {
+    "anecdote": 5,
+    "empirical": 7,
+    "values": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "health",
+   "title": "Fat loss is a sustained calorie deficit",
+   "statement": "Fat loss is driven mainly by diet through a calorie deficit (about a fifth to a quarter below maintenance), cannot be targeted to one body part, and proceeds at a sustainable few kilograms a month. Lasting results come from small changes and repeated daily choices kept up over years, and do not require daily gym visits.",
+   "rule": "Supports if the claim says fat or weight loss comes from a calorie deficit or diet, cannot be spot-targeted, or results from small sustained changes rather than quick or gym-heavy efforts.",
+   "support": [
+    627,
+    817,
+    863,
+    1126
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F50",
+   "support_checked": [
+    627,
+    817,
+    863,
+    1126
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Joseph Bullock",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 5,
+    "values": 1,
+    "anecdote": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "health",
+   "title": "Take depression and suicidal suffering seriously",
+   "statement": "Teen depression should be taken seriously even when its cause looks trivial to adults, and can show as unexplained headaches or stomach aches or as lost interest in activities once enjoyed. People who die by suicide act from unbearable suffering and hopelessness, not cowardice.",
+   "rule": "Supports if the claim says depression or suicidal suffering should be recognised from its signs and taken seriously rather than dismissed.",
+   "support": [
+    602,
+    1007,
+    1789
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F51",
+   "support_checked": [
+    602,
+    1007,
+    1789
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Anubhav Jain",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 2,
+    "values": 1,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Wealth comes from owning, not wages",
+   "statement": "Several authors hold that wages or salary alone do not build wealth; owning a business or income-producing assets does. The stated mechanism is leverage: an owner can scale operations and passive income keeps paying, while an employee's earnings stay tied to the hours they personally work. Hector Quintanilla supplies three of the answers.",
+   "rule": "Supports if the claim says wealth comes from owning a business or income-producing assets rather than from wages, salary, or trading hours for pay.",
+   "support": [
+    11,
+    166,
+    246,
+    624,
+    699,
+    776,
+    1364
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F52",
+   "support_checked": [
+    11,
+    166,
+    246,
+    624,
+    699,
+    776,
+    1364
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 7
+   },
+   "authors": 5,
+   "questions": 7,
+   "top_author": [
+    "Hector Quintanilla",
+    3
+   ],
+   "top_author_share": 0.43,
+   "in_field": 3,
+   "claim_types": {
+    "empirical": 2,
+    "values": 14,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Start early so compounding does the work",
+   "statement": "Small sums invested early, and held for long periods, grow many times over because of compounding, so a short early investing period can beat a much larger, later one and money spent now carries a hidden cost.",
+   "rule": "Supports if the claim says investing early or holding for a long time lets compounding turn small sums into large ones, or that time invested matters more than the amount.",
+   "support": [
+    121,
+    153,
+    290,
+    1255,
+    1261,
+    1418
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F53",
+   "support_checked": [
+    121,
+    153,
+    290,
+    1255,
+    1261,
+    1418
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6
+   },
+   "authors": 3,
+   "questions": 6,
+   "top_author": [
+    "Adam Fayed",
+    3
+   ],
+   "top_author_share": 0.5,
+   "in_field": 6,
+   "claim_types": {
+    "empirical": 10,
+    "values": 5
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Investors fail through behaviour, not knowledge",
+   "statement": "Holding a low-cost broad index through downturns, without trying to time entries, is presented as the main route to stock-market wealth; investors fall short mainly because they panic-sell in crashes, lack patience, or drift into short-term trading, not because they lack knowledge. Corrections are framed as routine, and a first crash as a test of emotional suitability. Most of this support comes from Adam Fayed across several answers.",
+   "rule": "Supports if the claim says long-term buy-and-hold (especially of a broad index) works and that investors fail through panic selling, impatience, timing attempts or short-term trading rather than lack of knowledge.",
+   "support": [
+    153,
+    270,
+    290,
+    393,
+    1274,
+    1326
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F54",
+   "support_checked": [
+    153,
+    270,
+    290,
+    393,
+    1274,
+    1326
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 6,
+   "top_author": [
+    "Adam Fayed",
+    4
+   ],
+   "top_author_share": 0.67,
+   "in_field": 5,
+   "claim_types": {
+    "empirical": 9,
+    "values": 8,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Rising income gets eaten by lifestyle",
+   "statement": "Higher income tends to turn into higher spending through consumption habits and social pressure, such as upgrading housing or cars with each raise, so earning more without controlling spending does not build wealth. Andrew Ferebee disagrees: he holds that below roughly $75,000-100,000 a year the problem is income, and that earning more beats cutting costs because cuts have a floor.",
+   "rule": "Supports if the claim says increases in income are absorbed by lifestyle inflation or that earning more is futile without controlling spending; against if it says raising income matters more than controlling spending.",
+   "support": [
+    297,
+    393,
+    1241,
+    1418
+   ],
+   "against": [
+    246,
+    360
+   ],
+   "generic": false,
+   "id": "F55",
+   "support_checked": [
+    297,
+    393,
+    1241,
+    1418
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 3,
+   "questions": 4,
+   "top_author": [
+    "Sahil Bhadviya",
+    2
+   ],
+   "top_author_share": 0.5,
+   "in_field": 4,
+   "claim_types": {
+    "empirical": 5,
+    "values": 7
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Keep an emergency cash reserve",
+   "statement": "Keep an emergency fund in cash so that a shock does not force you to borrow from relatives or break investments. Authors disagree on size: one says six months of salary before anything else, another says keep it small and move the rest into income-producing or appreciating assets.",
+   "rule": "Supports if the claim recommends holding an emergency cash fund or describes the harm of not having one.",
+   "support": [
+    246,
+    1241,
+    1326
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F56",
+   "support_checked": [
+    246,
+    1241,
+    1326
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Andrew Ferebee",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "values": 9,
+    "empirical": 1,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Talked-about giveaways beat paid ads",
+   "statement": "Cheap, memorable gestures or giveaways that people talk about and share, such as a free-suit giveaway requiring likes and shares or Domino's repairing potholes, bring customers and build a brand more effectively than conventional paid advertising; giving value freely first builds the excitement that later supports charging.",
+   "rule": "Supports if the claim says giving something away or doing a memorable, talked-about act works as marketing, better than or in place of paid advertising.",
+   "support": [
+    23,
+    656,
+    1074,
+    1353
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F57",
+   "support_checked": [
+    23,
+    656,
+    1074,
+    1353
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "partly": 1
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Rahul Sharma",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 2,
+   "claim_types": {
+    "anecdote": 6,
+    "values": 2,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Sellers quietly make you pay more",
+   "statement": "Businesses use tactics customers rarely notice to raise the effective price or deliver less than promised: placing higher-margin goods at eye level, shrinking pack sizes instead of raising prices, hidden caps on 'unlimited' plans, anchoring a buyer on a remembered low number, and ads with non-food stand-ins.",
+   "rule": "Supports if the claim describes a seller practice that makes customers pay more or get less than they perceive.",
+   "support": [
+    234,
+    1003,
+    1244,
+    1546,
+    1662
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F58",
+   "support_checked": [
+    234,
+    1003,
+    1244,
+    1546,
+    1662
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4,
+    "partly": 1
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Kalyan Karki",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 3,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Judge purchases by need and total cost",
+   "statement": "Decide on a purchase by whether you genuinely need it and what it costs in total, not by framings such as the size of the discount or the monthly payment, because the money is gone for good.",
+   "rule": "Supports if the claim says to evaluate a purchase by real need or total cost rather than by discounts, monthly payments or similar framing.",
+   "support": [
+    360,
+    991,
+    1761
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F59",
+   "support_checked": [
+    360,
+    991,
+    1761
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Andrew Ferebee",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "values": 4,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Keeping money is its own skill",
+   "statement": "Preserving capital is treated as a separate and at least equally hard skill from earning it: after a windfall, treat the principal as untouchable and live on what it earns, because a large windfall can be lost quickly. The very wealthy apply the same rule by financing large purchases at low interest rather than liquidating investments that earn more than the loan costs.",
+   "rule": "Supports if the claim says protecting principal or invested capital is a priority or a distinct skill, e.g. living off returns or borrowing rather than selling investments.",
+   "support": [
+    593,
+    1163,
+    1353
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F60",
+   "support_checked": [
+    593,
+    1163,
+    1353
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Eric Rodriguez",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 2,
+   "claim_types": {
+    "values": 3,
+    "empirical": 2,
+    "anecdote": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Wealth is slow; no shortcuts",
+   "statement": "Building wealth or a business takes years of patience; there is no shortcut to rapid riches, and sustained growth and sticking with one idea over a long time matter more than speed.",
+   "rule": "Supports if the claim says wealth or business growth requires long-term patience or persistence and that quick shortcuts do not exist or matter less than longevity.",
+   "support": [
+    128,
+    130,
+    867,
+    1220
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F61",
+   "support_checked": [
+    128,
+    130,
+    867,
+    1220
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Dr. Balaji Viswanathan",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 4,
+   "claim_types": {
+    "values": 7,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "money",
+   "title": "Spare time and money spent on growth",
+   "statement": "How you use free hours and discretionary money, on reading, learning and a network of wiser or richer people rather than on consumption or TV, is said to separate those who build wealth from those who do not, because these pay off later.",
+   "rule": "Supports if the claim says spending leisure time or discretionary money on learning, reading or building a network (versus consumption or TV) shapes long-term wealth.",
+   "support": [
+    82,
+    1220,
+    1383,
+    1437,
+    1900
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F62",
+   "support_checked": [
+    82,
+    1220,
+    1383,
+    1437,
+    1900
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 4
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Kailash Namata",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "values": 8,
+    "anecdote": 2,
+    "empirical": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "categories": [
+    "psychology",
+    "relationships"
+   ],
+   "title": "Small behaviours reveal true character",
+   "statement": "A person's real character shows in small things rather than first impressions: how they treat waiting staff and others who can do nothing for them, and whether they lie about minor matters. Dazzling early appeal can hide selfishness in a partner, and an unimpressive first impression can hide a caring one.",
+   "rule": "Supports if the claim says small behaviours (treatment of lower-status people or those who cannot benefit them, small lies) reveal character or predict how someone will treat you, or that first impressions or initial appeal are an unreliable guide to a person.",
+   "support": [
+    142,
+    253,
+    1493,
+    1551,
+    437,
+    585,
+    673,
+    827
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F63",
+   "support_checked": [
+    142,
+    253,
+    437,
+    585,
+    673,
+    827,
+    1493,
+    1551
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 7,
+    "partly": 1
+   },
+   "authors": 8,
+   "questions": 8,
+   "top_author": [
+    "Andrew Ferebee",
+    1
+   ],
+   "top_author_share": 0.12,
+   "in_field": 1,
+   "claim_types": {
+    "values": 15,
+    "empirical": 1,
+    "anecdote": 3
+   },
+   "strength": "strong"
+  },
+  {
+   "category": "relationships",
+   "title": "Neediness repels, independence attracts",
+   "statement": "Neediness, over-eager messaging and visible desperation drive potential partners away, while having your own life, not fixating on one person, giving the other room to miss you and being willing to let them walk away make you attractive. The stated mechanism is that eagerness signals a fear of not being enough, and the less invested partner holds more power.",
+   "rule": "Supports if the claim says neediness, clinging, desperation or over-pleasing repels a partner, or that independence, giving space or willingness to walk away attracts.",
+   "support": [
+    257,
+    676,
+    683,
+    979,
+    1012,
+    1333,
+    1465,
+    1661
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F64",
+   "support_checked": [
+    257,
+    676,
+    683,
+    979,
+    1012,
+    1333,
+    1465,
+    1661
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6,
+    "partly": 2
+   },
+   "authors": 7,
+   "questions": 8,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.25,
+   "in_field": 3,
+   "claim_types": {
+    "values": 13,
+    "empirical": 1,
+    "anecdote": 4
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Love lives in small, steady acts",
+   "statement": "Bonds are built and shown through small, repeated, practical acts, such as attentive care when a partner is in pain, a daily phone-free conversation or a bedtime ritual, rather than through grand declarations. One author adds that starting with grand gestures sets an unsustainable standard that eventually annoys.",
+   "rule": "Supports if the claim says love or closeness is built or shown through small, recurring or practical acts rather than grand or extreme gestures.",
+   "support": [
+    688,
+    1333,
+    1355,
+    1467,
+    1491,
+    1523,
+    1661
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F65",
+   "support_checked": [
+    688,
+    1333,
+    1355,
+    1467,
+    1491,
+    1523,
+    1661
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6,
+    "partly": 1
+   },
+   "authors": 7,
+   "questions": 6,
+   "top_author": [
+    "Marie Lyn",
+    1
+   ],
+   "top_author_share": 0.14,
+   "in_field": 1,
+   "claim_types": {
+    "anecdote": 5,
+    "values": 4
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Women weigh character over looks",
+   "statement": "Several authors say women's attraction to men depends more on perceived character, personality, emotional impact and choices (such as visible kindness) than on looks, which makes male attractiveness more dependent on context and choices than female attractiveness.",
+   "rule": "Supports if the claim says women's attraction depends more on character, personality, emotional connection or choices than on physical appearance.",
+   "support": [
+    58,
+    127,
+    485,
+    574,
+    676
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F66",
+   "support_checked": [
+    58,
+    485,
+    574,
+    676
+   ],
+   "dropped": [
+    127
+   ],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "no": 1,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 4,
+   "top_author": [
+    "Andrew Ferebee",
+    2
+   ],
+   "top_author_share": 0.5,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 4,
+    "values": 5
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Beat approach fear by small exposures",
+   "statement": "Fear of approaching strangers or reaching out is overcome by acting despite it, through a short burst of bravery or graded daily exposure that starts easy and gets harder, because the risk is to ego rather than survival and you cannot know the answer without trying.",
+   "rule": "Supports if the claim says approach or social anxiety is overcome by deliberately acting (bravery bursts, graded exposure, saying hello anyway) or that the social risk is smaller than instinct suggests.",
+   "support": [
+    683,
+    1446,
+    1462,
+    1466
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F67",
+   "support_checked": [
+    683,
+    1446,
+    1462,
+    1466
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Zipho Tefu",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 0,
+   "claim_types": {
+    "anecdote": 4,
+    "values": 5,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Concrete steps to protect children",
+   "statement": "Parents should take concrete precautions against abusers: never force a child to spend time with an adult the child is uncomfortable with, gently question a child who suddenly turns withdrawn, act on complaints, and agree a family code word for pickups. Two of the three answers (Katta.sushmitha, Manjari) are near-identical.",
+   "rule": "Supports if the claim recommends a specific parental practice to protect children from predatory or unauthorised adults.",
+   "support": [
+    18,
+    928,
+    1257
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F68",
+   "support_checked": [
+    18,
+    928,
+    1257
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Katta.sushmitha",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "values": 6,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Parent through trust, not control",
+   "statement": "Parents get better results by trusting children and gradually granting autonomy (letting them try tasks first, giving grown children independence, letting them choose a spouse) and by not judging, because children open up when they do not fear judgment and extreme control can cause anxiety. One author describes firm, decisive intervention ending a teenager's school refusal.",
+   "rule": "Supports if the claim favours giving children autonomy, trust or non-judgment over control; against if it favours firm authoritative intervention.",
+   "support": [
+    720,
+    1201,
+    1415,
+    1436,
+    1790,
+    1804,
+    1859
+   ],
+   "against": [
+    939
+   ],
+   "generic": false,
+   "id": "F69",
+   "support_checked": [
+    720,
+    1201,
+    1436,
+    1790,
+    1804,
+    1859
+   ],
+   "dropped": [
+    1415
+   ],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6,
+    "no": 1
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "McKayla Kennedy",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 1,
+   "claim_types": {
+    "values": 2,
+    "anecdote": 5
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Say it now, out loud",
+   "statement": "Feelings, affection and unresolved issues should be expressed explicitly rather than assumed, because even people who know they are loved sometimes need verbal reassurance, relationships without communication fail, and time to say it may run out. Offering openness first tends to bring trust back.",
+   "rule": "Supports if the claim urges openly saying feelings, affection or vulnerability, or resolving issues now, rather than assuming the other person knows or that there is time.",
+   "support": [
+    353,
+    875,
+    1344,
+    1446,
+    1583,
+    1732
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F70",
+   "support_checked": [
+    353,
+    875,
+    1344,
+    1446,
+    1583,
+    1732
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 2,
+    "supports": 4
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "Ellen Margaret",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 1,
+   "claim_types": {
+    "values": 6,
+    "anecdote": 4
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Commitment, not feelings, sustains bonds",
+   "statement": "Long-lasting relationships rest on deliberate commitment more than on feelings, which come and go: supporting a partner through tough times even mid-disagreement and giving up ego and the need to win.",
+   "rule": "Supports if the claim says a lasting relationship depends on chosen commitment or effort through conflict (setting aside feelings, ego or winning).",
+   "support": [
+    1065,
+    1242,
+    1339
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F71",
+   "support_checked": [
+    1065,
+    1242,
+    1339
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 2
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Anubhav Jain",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "values": 4
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "relationships",
+   "title": "Repeated failures point to yourself",
+   "statement": "A run of bad relationships points to patterns in your own choices rather than bad luck, which can trace back to childhood relationships with parents; after a breakup the answer is to work on yourself rather than blame others.",
+   "rule": "Supports if the claim says recurring relationship problems stem from your own patterns or history and call for self-work rather than blaming partners.",
+   "support": [
+    253,
+    761,
+    1216
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F72",
+   "support_checked": [
+    253,
+    761,
+    1216
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Kathleen Stevenson",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "values": 5,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "stories",
+   "title": "Rudeness may hide someone's hardship",
+   "statement": "Someone who seems rude or cold may be carrying hidden hardship or a painful past, so respond with kindness and avoid judging. Asim Qureshi warns the other way, that naivety about others' darker motives is costly.",
+   "rule": "Supports if the claim says unpleasant behaviour may stem from hidden suffering and so warrants kindness or withheld judgment; against if it warns against assuming others are benign.",
+   "support": [
+    1348,
+    1787,
+    1868
+   ],
+   "against": [
+    181
+   ],
+   "generic": true,
+   "id": "F73",
+   "support_checked": [
+    1348,
+    1787,
+    1868
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Ann McConnell",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "anecdote": 4,
+    "values": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "stories",
+   "title": "Small acts of help last",
+   "statement": "Small, cheap acts of help or thanks can matter a great deal and for a long time: a stranger's help remembered for decades, a small kindness changing someone's attitude. They are worth doing even when the larger problem is too big to solve, because they matter to the individual helped.",
+   "rule": "Supports if the claim says small or low-cost acts of kindness, help or gratitude have meaningful or lasting effects.",
+   "support": [
+    843,
+    1082,
+    1334,
+    1348,
+    1479,
+    1874
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F74",
+   "support_checked": [
+    843,
+    1082,
+    1334,
+    1348,
+    1479,
+    1874
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5,
+    "partly": 1
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "Linda Farquhar",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 0,
+   "claim_types": {
+    "anecdote": 7,
+    "values": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "stories",
+   "title": "Others' worse suffering shrinks your problems",
+   "statement": "Recalling people who lost everything, extreme endurance stories or a family's sacrifices puts everyday problems in proportion, helping you push through discomfort, accept loss and drop complaints or entitlement.",
+   "rule": "Supports if the claim says comparing your situation with others' greater suffering or sacrifice reduces your own complaints, discomfort or entitlement.",
+   "support": [
+    322,
+    739,
+    785,
+    1562,
+    1819
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F75",
+   "support_checked": [
+    322,
+    739,
+    785,
+    1562,
+    1819
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 4
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Siddhant Chimankar",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "anecdote": 5,
+    "empirical": 1,
+    "values": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "stories",
+   "title": "Hardship need not block success",
+   "statement": "Setbacks, poverty, illness or tragedy do not prevent later success, and childhood hardship can build the persistence that drives it; what matters is choosing to keep fighting. Support is mostly anecdotes of individuals.",
+   "rule": "Supports if the claim says severe setbacks or hardship did not prevent, or helped produce, later success.",
+   "support": [
+    306,
+    1650,
+    1722,
+    1740,
+    1855,
+    1868
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F76",
+   "support_checked": [
+    306,
+    1650,
+    1722,
+    1740,
+    1855,
+    1868
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 6
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "RISHI SONI",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 0,
+   "claim_types": {
+    "values": 1,
+    "anecdote": 6,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "stories",
+   "categories": [
+    "stories",
+    "pop-culture"
+   ],
+   "title": "Self-belief makes unlikely success possible",
+   "statement": "Believing you can do something, even seeing yourself as already what you aspire to be, is said to build the capacity to do it and sustain people through hardship, and ignorance of limits can lead to the seemingly impossible, while giving up before trying guarantees defeat. Anubhav Jain disagrees: faked confidence is short-lived and breeds overconfidence or fear of exposure; real confidence follows from honestly working on strengths and weaknesses.",
+   "rule": "Supports if the claim says self-belief, or persisting in trying, precedes and enables achievement or makes unlikely success possible; against if it says confidence should follow from real ability rather than be assumed or faked.",
+   "support": [
+    1616,
+    1621,
+    1720,
+    522,
+    1040,
+    1660
+   ],
+   "against": [
+    806
+   ],
+   "generic": false,
+   "id": "F77",
+   "support_checked": [
+    522,
+    1040,
+    1616,
+    1621,
+    1660,
+    1720
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 5,
+    "partly": 1
+   },
+   "authors": 6,
+   "questions": 6,
+   "top_author": [
+    "Josyula Susmitha",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 0,
+   "claim_types": {
+    "anecdote": 4,
+    "values": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Reflecting words back makes people feel heard",
+   "statement": "Repeating back or restating what someone said, or naming the emotion they show, makes them feel heard; this builds rapport, keeps them talking and lowers tension, including with upset or hostile people.",
+   "rule": "Supports if the claim says that repeating, restating or naming back another person's words or feelings builds rapport, keeps them talking or calms them.",
+   "support": [
+    81,
+    550,
+    715
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F78",
+   "support_checked": [
+    81,
+    550,
+    715
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Anna Guze",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 4,
+    "values": 1,
+    "anecdote": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Lower defences before trying to persuade",
+   "statement": "People resist when they feel attacked, contradicted or accused, and change their minds only when they feel safe and understood. Phrasing that avoids accusation (asking 'what' not 'why', 'and' not 'but'), compassion toward hostility, and small agreed steps open people up where pushing your own view does not.",
+   "rule": "Supports if the claim says persuasion or de-escalation works by making the other person feel safe or understood, or that attacking, pushing or accusatory phrasing makes people defend their position.",
+   "support": [
+    108,
+    550,
+    553,
+    715,
+    1115,
+    1166
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F79",
+   "support_checked": [
+    108,
+    550,
+    553,
+    715,
+    1115,
+    1166
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4,
+    "partly": 2
+   },
+   "authors": 6,
+   "questions": 5,
+   "top_author": [
+    "Joshua Simpson",
+    1
+   ],
+   "top_author_share": 0.17,
+   "in_field": 2,
+   "claim_types": {
+    "empirical": 4,
+    "values": 4,
+    "anecdote": 7
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Silence draws out more information",
+   "statement": "Staying quiet after someone answers, keeping eye contact, or simply letting them keep talking leads them to say more, often more than they intended.",
+   "rule": "Supports if the claim says staying silent, letting someone keep talking, or echoing their last words prompts them to reveal or say more.",
+   "support": [
+    550,
+    1464,
+    1750
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F80",
+   "support_checked": [
+    550,
+    1464,
+    1750
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Edison",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 4,
+    "values": 1,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Admitting flaws beats boasting",
+   "statement": "Sharing embarrassing failures and admitting mistakes with humility makes a person more charming and builds rapport better than sharing accomplishments; achievements earn more admiration when others discover them rather than hear them boasted.",
+   "rule": "Supports if the claim says admitting flaws or failures, or not boasting, makes people like or admire you more than displaying achievements.",
+   "support": [
+    530,
+    585,
+    1089
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F81",
+   "support_checked": [
+    530,
+    585,
+    1089
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Erick Diaz",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "values": 6,
+    "anecdote": 1,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "First numbers anchor later judgments",
+   "statement": "The first number people encounter pulls later estimates, prices and acceptable offers toward it, even when it is random or known to be wrong, and warnings do not remove the effect. Hence an aggressive opening offer, or a large request followed by a smaller one, shifts outcomes, and a big discount from an inflated opening price misleads buyers.",
+   "rule": "Supports if the claim says an initial number, price or request shifts later judgments, offers or acceptance toward it.",
+   "support": [
+    482,
+    650,
+    981,
+    1234
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F82",
+   "support_checked": [
+    482,
+    650,
+    981,
+    1234
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 3
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Srinath Nalluri",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 3,
+   "claim_types": {
+    "anecdote": 1,
+    "empirical": 8
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Small first steps lead to bigger change",
+   "statement": "People act consistently with earlier small commitments, so a small yes, a small first purchase, or small agreed steps make a larger request or change more likely than one big push; one answer applies this to helping someone leave a cult one concrete practice at a time.",
+   "rule": "Supports if the claim says securing small agreements, commitments or steps first makes larger compliance or change more likely.",
+   "support": [
+    44,
+    640,
+    650,
+    715
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F83",
+   "support_checked": [
+    44,
+    640,
+    650,
+    715
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "partly": 1,
+    "supports": 3
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Jean-Marie Valheur",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 2,
+   "claim_types": {
+    "anecdote": 4,
+    "empirical": 6
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "People copy what others around them do",
+   "statement": "People take cues from those around them and drift toward the group's behaviour even when the group is plainly wrong or acting oddly, including people who start out confident. One answer applies this social proof to women's attraction, while saying male attraction does not rely on it the same way.",
+   "rule": "Supports if the claim says people adjust their behaviour, judgments or attraction to match what others around them are doing or feeling.",
+   "support": [
+    233,
+    640,
+    1820
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F84",
+   "support_checked": [
+    233,
+    640,
+    1820
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Tomas McIntee",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 6
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Confidence is built by acting, not waited for",
+   "statement": "Confidence comes from repeated action, discipline and preparation: each time you speak up being social gets easier, and acting out confident behaviour deliberately becomes natural over time. Answers split on faking it: some say deliberately acting confident works, while others say faked confidence is detected, and one warns over-rehearsed body language is a handicap if it stays fake.",
+   "rule": "Supports if the claim says confidence is developed through practice, action, discipline or preparation rather than being innate or felt first.",
+   "support": [
+    179,
+    1115,
+    1403,
+    1475,
+    1584
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F85",
+   "support_checked": [
+    179,
+    1115,
+    1403,
+    1475,
+    1584
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4,
+    "partly": 1
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Omar Delawar",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 1,
+   "claim_types": {
+    "values": 5,
+    "empirical": 2,
+    "anecdote": 6
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Involuntary body cues betray true feelings",
+   "statement": "Specific nonverbal cues that are hard to fake, such as where feet point, how much someone gestures while telling a story, or pulling away when questions get difficult, are said to reveal whom a person likes or whether they are telling the truth.",
+   "rule": "Supports if the claim says a specific nonverbal cue reveals a person's real feelings or whether they are lying.",
+   "support": [
+    470,
+    623,
+    1431
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F86",
+   "support_checked": [
+    470,
+    623,
+    1431
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Sneha Pansari",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 5,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "psychology",
+   "title": "Treat yourself with self-compassion",
+   "statement": "Treating yourself with the encouragement you would give a friend, accepting compliments rather than batting them away, and building self-love improves how you see yourself and is presented as the basis for caring for others.",
+   "rule": "Supports if the claim advises kindness, acceptance or love toward oneself instead of harsh self-judgment.",
+   "support": [
+    507,
+    1438,
+    1895
+   ],
+   "against": [],
+   "generic": true,
+   "id": "F87",
+   "support_checked": [
+    507,
+    1438,
+    1895
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 2,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Iva Izabela Miholic",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 2,
+   "claim_types": {
+    "values": 4,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "society",
+   "title": "False accusations against men cause serious harm",
+   "statement": "False or hasty accusations against men can ruin them and their families, as in a case of years in prison before recantation, so accusations should not be taken as automatically true; one answer says unpunished false accusations erode respect between genders, and another claims most cases filed against men in India are false.",
+   "rule": "Supports if the claim says false accusations against men are common or seriously harmful, or that accusations should not be presumed true.",
+   "support": [
+    758,
+    1429,
+    1699,
+    1719
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F88",
+   "support_checked": [
+    758,
+    1429,
+    1699,
+    1719
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Praveen SV",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 2,
+    "anecdote": 1,
+    "values": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "society",
+   "title": "Speak up rather than wait for protection",
+   "statement": "You cannot rely on others to protect you; speaking up, shouting for help, learning self-defence or reporting through official channels is presented as what deters harassers, protects others and gets action.",
+   "rule": "Supports if the claim says individuals should speak up, defend themselves or act themselves rather than wait for others to protect or fight for them.",
+   "support": [
+    965,
+    1202,
+    1681,
+    1730,
+    1744
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F89",
+   "support_checked": [
+    965,
+    1202,
+    1681,
+    1730,
+    1744
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4,
+    "partly": 1
+   },
+   "authors": 5,
+   "questions": 5,
+   "top_author": [
+    "Krishna Suryakanth",
+    1
+   ],
+   "top_author_share": 0.2,
+   "in_field": 0,
+   "claim_types": {
+    "values": 4,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "society",
+   "title": "Read the epics as moral allegory",
+   "statement": "Indian epics such as the Mahabharata are best read for ethical and existential meaning, as allegories of an inner moral struggle that each person decides, rather than mined as historical record.",
+   "rule": "Supports if the claim says the epics or yuga stories should be read as ethical, inner or allegorical teaching rather than literal history.",
+   "support": [
+    519,
+    725,
+    1433
+   ],
+   "against": [
+    654,
+    1319
+   ],
+   "generic": false,
+   "id": "F90",
+   "support_checked": [
+    519,
+    725,
+    1433
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Adarsh Gupta",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 1,
+   "claim_types": {
+    "values": 4,
+    "empirical": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "society",
+   "title": "Indian sexual conservatism is not ancient",
+   "statement": "Ancient Indian culture treated public affection, premarital sex and sexual imagery as normal; customs such as arranged or child marriage and midnight weddings are said to have arisen later as defensive responses to medieval invasions rather than from ancient tradition.",
+   "rule": "Supports if the claim says a present-day conservative Indian custom about sex or marriage is not ancient, either because ancient India was open about it or because it arose in response to medieval invasions.",
+   "support": [
+    103,
+    1301,
+    1319
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F91",
+   "support_checked": [
+    103,
+    1301,
+    1319
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Balaji N",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 5
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "society",
+   "title": "Society judges the same act by gender",
+   "statement": "Society reacts to the same behaviour differently depending on the person's gender, such as sex outside marriage or partner preferences, and answers call one-sided claims to equality, rights without equal responsibilities, a double standard.",
+   "rule": "Supports if the claim says the same conduct, choice or standard is judged or applied differently to men and women.",
+   "support": [
+    227,
+    1045,
+    1627
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F92",
+   "support_checked": [
+    227,
+    1045,
+    1627
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 2,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Azher Mohammad",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "values": 6
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "society",
+   "title": "Indian law limits police arrest powers",
+   "statement": "Indian law restricts arbitrary arrest: no automatic arrest for offences punishable up to seven years (with reasons recorded), limits on arresting women, a duty to register FIRs, and no right to demand proof of a relationship without suspicion. Two of the four supporting answers come from one question (q541).",
+   "rule": "Supports if the claim states a legal limit on police power to arrest, detain or refuse a complaint, or treats such police conduct as violating citizens' rights.",
+   "support": [
+    588,
+    669,
+    1240,
+    1735
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F93",
+   "support_checked": [
+    588,
+    669,
+    1240,
+    1735
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 3,
+   "top_author": [
+    "Sumiteshwar Choudhary",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 9,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "career",
+   "title": "Quantify results on your resume",
+   "statement": "A resume exists to get an interview, so it should show the measurable impact of your work, with numbers where possible, rather than list job responsibilities.",
+   "rule": "Supports if the claim says resume entries should show quantified results or impact rather than duties.",
+   "support": [
+    70,
+    243,
+    869
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F94",
+   "support_checked": [
+    70,
+    243,
+    869
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Jeshua Aswin",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 2,
+   "claim_types": {
+    "values": 6,
+    "empirical": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "career",
+   "title": "Employers are not loyal, so don't be",
+   "statement": "Employers see staff as replaceable and expendable, so do not turn down opportunities out of loyalty, expect layoffs, and keep skills sharp; changing employers usually raises pay faster. Two of three authors answer the same question (q1101).",
+   "rule": "Supports if the claim says employees should not rely on or offer company loyalty because employers treat them as replaceable.",
+   "support": [
+    139,
+    1250,
+    1423
+   ],
+   "against": [
+    195
+   ],
+   "generic": true,
+   "id": "F95",
+   "support_checked": [
+    139,
+    1250,
+    1423
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 2,
+   "top_author": [
+    "Adam Bergen",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 1,
+    "values": 8
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "career",
+   "title": "Good work needs visibility to be rewarded",
+   "statement": "Recognition and promotion depend on self-promotion, a manager who fights for you, likeability and attitude, not output alone, so strong performers who do not publicise their work lose out to weaker self-promoters. One answer instead says excellent work in your current job is what earns later opportunities.",
+   "rule": "Supports if the claim says rewards at work depend on visibility, self-promotion, manager advocacy, likeability or attitude beyond the quality of the work itself.",
+   "support": [
+    139,
+    1053,
+    1424,
+    1504
+   ],
+   "against": [
+    803
+   ],
+   "generic": false,
+   "id": "F96",
+   "support_checked": [
+    139,
+    1053,
+    1424,
+    1504
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 4
+   },
+   "authors": 4,
+   "questions": 4,
+   "top_author": [
+    "Adam Bergen",
+    1
+   ],
+   "top_author_share": 0.25,
+   "in_field": 1,
+   "claim_types": {
+    "empirical": 1,
+    "values": 4,
+    "anecdote": 5
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "career",
+   "title": "Interviews are a two-way evaluation",
+   "statement": "An interview is a chance for the candidate to assess the employer and mutual fit, not only to win the job; how the interviewer behaves, such as demanding your camera on while keeping theirs off, signals the employer's culture.",
+   "rule": "Supports if the claim says candidates should use the interview to evaluate the employer or fit.",
+   "support": [
+    51,
+    189,
+    805
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F97",
+   "support_checked": [
+    51,
+    189,
+    805
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 2,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Vishan Pratap",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 2,
+   "claim_types": {
+    "values": 2,
+    "anecdote": 2
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "career",
+   "title": "Judge work by output, not hours",
+   "statement": "People should be judged and managed on agreed outcomes and the quality of their work, not hours online or visible effort, which employees can stage, for example by delaying when emails are sent.",
+   "rule": "Supports if the claim says work should be measured by outcomes rather than hours or visible effort, or that visible effort is staged.",
+   "support": [
+    195,
+    475,
+    921
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F98",
+   "support_checked": [
+    195,
+    475,
+    921
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Arun Kumar",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 3,
+   "claim_types": {
+    "values": 4,
+    "anecdote": 3
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "pop-culture",
+   "title": "Audiences, not critics, shape what succeeds",
+   "statement": "Producers deliver what the audience wants, even changing a film's ending after considering audience reaction, and audience rewards can diverge sharply from critics' ratings, with low-rated films out-earning well-rated ones.",
+   "rule": "Supports if the claim says audience demand or reaction drives content or commercial success independently of critical quality.",
+   "support": [
+    111,
+    157,
+    200,
+    390
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F99",
+   "support_checked": [
+    111,
+    157,
+    200,
+    390
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3,
+    "partly": 1
+   },
+   "authors": 3,
+   "questions": 4,
+   "top_author": [
+    "Manav Sethi",
+    2
+   ],
+   "top_author_share": 0.5,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 4,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  },
+  {
+   "category": "pop-culture",
+   "title": "Screen media changes real-world behaviour",
+   "statement": "Films, TV and games have real effects on audiences: Hindi films spread myths about reality, shooting games are argued to build real-world aim and the capacity to kill, and Avatar triggered post-film depression among fans.",
+   "rule": "Supports if the claim says films, TV or games change viewers' real-world beliefs, skills, behaviour or mood.",
+   "support": [
+    168,
+    1253,
+    1649
+   ],
+   "against": [],
+   "generic": false,
+   "id": "F100",
+   "support_checked": [
+    168,
+    1253,
+    1649
+   ],
+   "dropped": [],
+   "unlabelled": [],
+   "labels": {
+    "supports": 3
+   },
+   "authors": 3,
+   "questions": 3,
+   "top_author": [
+    "Zaisha Malik",
+    1
+   ],
+   "top_author_share": 0.33,
+   "in_field": 0,
+   "claim_types": {
+    "empirical": 3,
+    "anecdote": 1
+   },
+   "strength": "moderate"
+  }
+ ],
+ "meta_themes": [
+  {
+   "title": "Small consistent effort beats quick fixes",
+   "statement": "Across habits, fitness, money and relationships, results come from small actions repeated over long horizons that compound, not from intense bursts or shortcuts. Starting early and sticking with it matters more than the size of any single effort.",
+   "findings": [
+    "Small daily actions compound over years",
+    "Regular moderate exercise, not intense bursts",
+    "Fat loss is a sustained calorie deficit",
+    "Start early so compounding does the work",
+    "Wealth is slow; no shortcuts",
+    "Love lives in small, steady acts"
+   ]
+  },
+  {
+   "title": "Surroundings shape you more than willpower",
+   "statement": "The environment and company you keep steer behaviour more reliably than self-control: removing distractions improves focus and study, and people drift toward the standards and behaviour of those around them. Choosing inputs deliberately is presented as the main lever.",
+   "findings": [
+    "Redesign environment instead of using willpower",
+    "Spend time with people ahead of you",
+    "People copy what others around them do",
+    "Spare time and money spent on growth"
+   ]
+  },
+  {
+   "title": "Action comes before confidence, motivation and passion",
+   "statement": "Confidence, motivation and passion are described as products of doing rather than prerequisites for it: acting imperfectly, exposing yourself to fear and staying with a field build the feelings people wait for. Consuming inspiration or information without acting changes nothing.",
+   "findings": [
+    "Act now rather than wait",
+    "Motivational content substitutes for action",
+    "Knowledge only pays when applied",
+    "Confidence is built by acting, not waited for",
+    "Beat approach fear by small exposures",
+    "Practise discomfort to build tolerance",
+    "Build skill first; passion follows"
+   ]
+  },
+  {
+   "title": "Listening and making people feel understood wins them over",
+   "statement": "Across social, persuasive and work settings, people respond to being heard: listening more than talking, reflecting their words, leaving silences and avoiding attack lower defences and build liking. Humility and people skills outweigh displays of intelligence or achievement.",
+   "findings": [
+    "Listen more than you talk",
+    "Reflecting words back makes people feel heard",
+    "Lower defences before trying to persuade",
+    "Silence draws out more information",
+    "Admitting flaws beats boasting",
+    "Emotional and people skills drive success"
+   ]
+  },
+  {
+   "title": "Well-being depends on inner measures, not external scores",
+   "statement": "Contentment and self-worth suffer when tied to wealth, marks, others' approval or comparison with others; measuring against your own past, adjusting expectations and seeing problems in proportion are offered instead.",
+   "findings": [
+    "Happiness comes from within, not wealth",
+    "Don't hang happiness on others",
+    "Compare with your past self",
+    "Equating worth with marks harms students",
+    "Others' worse suffering shrinks your problems"
+   ]
+  },
+  {
+   "title": "Sustained practice and effort beat credentials and talent",
+   "statement": "Competence and results are attributed to persistent, hands-on effort rather than pedigree, rank or innate talent, and because most people do not put in that effort, doing so sets a person apart.",
+   "findings": [
+    "Practised skill beats credentials and pedigree",
+    "Effort counts above talent and outcome",
+    "Most people don't try, so effort differentiates",
+    "Build skill first; passion follows"
+   ]
+  }
+ ]
+}
