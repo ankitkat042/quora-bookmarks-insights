@@ -178,9 +178,9 @@ An independent reviewer critiqued the first draft against a sample of the data. 
 ## Not done
 
 - No exact bookmark dates; only order.
-- No raw data or images in the repo. Full answer text is published (except the link-only and
-  redacted ones) because the repo is private; the answers belong to their authors, so that should
-  be revisited before it is ever made public.
+- No raw data or images in the repo. Full answer text is published, except the link-only and
+  redacted ones; the repo owner decided on 2026-11-29 that this holds whether the repo is private
+  or public.
 
 ## What actually ran
 
