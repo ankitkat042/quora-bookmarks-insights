@@ -7,7 +7,8 @@ Commands (WORK_DIR holds bookmarks.jsonl-derived files; see PLAN.md):
   agree     categories.json + check.json -> agreement on the sample
   claims    extract.jsonl + categories.json -> claims-K.txt split into --parts groups
   pairs     findings-*.json -> pairs-K.txt for the support check, split into --parts
-  score     findings + support labels -> findings-scored.json with honest support counts
+  score     findings + support labels (+ generic-check.json) -> findings-scored.json
+  mergefix  fixup.jsonl (second, image pass) replaces records in extract.jsonl
 """
 import collections
 import glob
@@ -17,7 +18,8 @@ import random
 import re
 import sys
 
-SRC = "bookmarks.jsonl"
+# The working dataset written by normalize.py; run from the repo root or set QB_DATASET.
+SRC = os.environ.get("QB_DATASET", "bookmarks.jsonl")
 
 
 def load_jsonl(path):
@@ -120,40 +122,81 @@ def cmd_pairs(work, args):
     print("findings: %d | pairs: %d in %d files" % (len(findings), len(blocks), parts))
 
 
+def read_omit(work):
+    path = os.path.join(os.path.dirname(os.path.abspath(SRC)), "omit.txt")
+    if not os.path.exists(path):
+        return set()
+    return {int(m.group(1)) for line in open(path) for m in [re.match(r"\s*(\d+)", line)] if m}
+
+
 def cmd_score(work, args):
+    """Support counts use only answers the independent check labelled `supports`;
+    `partly` answers are listed but not counted. Each author counts once, each Anonymous
+    answer as its own author. Votes are never used."""
     src = bookmarks()
     qid = question_ids(src)
-    ex = {r["n"]: r for r in load_jsonl(os.path.join(work, "extract.jsonl"))}
+    omit = read_omit(work)
+    ex = {r["n"]: r for r in load_jsonl(os.path.join(work, "extract.jsonl")) if r["n"] not in omit}
     findings = json.load(open(os.path.join(work, "findings-all.json")))
     labels = {}
     for path in glob.glob(os.path.join(work, "support-*.json")):
         labels.update(json.load(open(path))["labels"])
+    gpath = os.path.join(work, "generic-check.json")
+    generic = json.load(open(gpath))["labels"] if os.path.exists(gpath) else {}
+
+    def author(n):
+        return src[n]["author"] if src[n]["author"] != "Anonymous" else "anon-%d" % n
+
     for f in findings:
         sup = sorted({n for n in f["support"] if n in ex})
         lab = {n: labels.get("%s-%d" % (f["id"], n)) for n in sup}
-        kept = [n for n in sup if lab[n] in ("supports", "partly")]
-        authors = collections.Counter(src[n]["author"] if src[n]["author"] != "Anonymous" else "anon-%d" % n for n in kept)
+        full = [n for n in sup if lab[n] == "supports"]
+        authors = collections.Counter(author(n) for n in full)
+        top = authors.most_common(1)[0] if authors else None
+        g = generic.get(f["id"], {})
         f.update(
-            support_checked=kept,
+            support_checked=full,
+            partly=[n for n in sup if lab[n] == "partly"],
             dropped=[n for n in sup if lab[n] == "no"],
             unlabelled=[n for n in sup if lab[n] is None],
+            against=[n for n in f.get("against", []) if n in ex],
             labels=collections.Counter(lab.values()),
             authors=len(authors),
-            questions=len({qid[n] for n in kept}),
-            top_author=authors.most_common(1)[0] if authors else None,
-            top_author_share=round(authors.most_common(1)[0][1] / len(kept), 2) if kept else None,
-            in_field=sum(1 for n in kept if ex[n].get("in_field") is True),
-            claim_types=collections.Counter(c.get("type") for n in kept for c in ex[n]["claims"]),
-            strength="strong" if len(authors) >= 8 and len({qid[n] for n in kept}) >= 5 else
+            questions=len({qid[n] for n in full}),
+            top_author=top if top and top[1] > 1 else None,
+            top_author_share=round(top[1] / len(full), 2) if top and top[1] > 1 else None,
+            in_field=sum(1 for n in full if ex[n].get("in_field") is True),
+            # claim types of the supporting answers, each answer counted once per type
+            claim_types=collections.Counter(t for n in full for t in {c.get("type") for c in ex[n]["claims"]}),
+            strength="strong" if len(authors) >= 8 and len({qid[n] for n in full}) >= 5 else
                      "moderate" if len(authors) >= 3 else "weak",
+            generic_by_writer=bool(f.get("generic")),
+            generic_check=g.get("label"),
+            baseline=g.get("baseline"),
+            adds=g.get("adds"),
+            generic=(g.get("label") == "generic") if g else bool(f.get("generic")),
         )
     json.dump(findings, open(os.path.join(work, "findings-scored.json"), "w"), indent=1, default=list)
     tot = collections.Counter()
     for f in findings:
         tot.update(f["labels"])
-    print("findings: %d | strength: %s | generic: %d | labels: %s" % (
+    print("findings: %d | strength: %s | generic check: %s | labels: %s" % (
         len(findings), dict(collections.Counter(f["strength"] for f in findings)),
-        sum(1 for f in findings if f.get("generic")), dict(tot)))
+        dict(collections.Counter(f["generic_check"] for f in findings)), dict(tot)))
+
+
+def cmd_mergefix(work, args):
+    """Replace first-pass extraction records with the second (image) pass."""
+    keep = {"n", "summary", "kind", "insight_value", "topics", "claims", "in_field", "time_sensitive",
+            "partial", "images_viewed", "image_essential", "image_note"}
+    main = {r["n"]: r for r in load_jsonl(os.path.join(work, "extract.jsonl"))}
+    fix = load_jsonl(os.path.join(work, "fixup.jsonl"))
+    for r in fix:
+        main[r["n"]] = {k: v for k, v in r.items() if k in keep}
+    with open(os.path.join(work, "extract.jsonl"), "w") as f:
+        for n in sorted(main):
+            f.write(json.dumps(main[n], ensure_ascii=False) + "\n")
+    print("replaced %d records" % len(fix))
 
 
 if __name__ == "__main__":

@@ -29,8 +29,10 @@ Some numbers: 1912 bookmarks from 1367 different people, written between 2010 an
 The answers belong to the people who wrote them. So I only kept the link, not the text, when:
 
 - the author marked the answer "not for reproduction" (95 of them),
-- Quora flagged it as plagiarised (40),
-- it is behind Quora's paywall (35).
+- it is behind Quora's paywall (37),
+- Quora flagged it as plagiarised (40).
+
+For posts that only share someone else's answer, the original answer's flags count, and the original author gets the credit.
 
 25 are redacted: they show up as *redacted* in the list and are left out of everything else, summaries included. Mostly Indian politics and religion, a few adult ones, and some celebrity gossip I don't want to repeat.
 
@@ -47,8 +49,8 @@ Quora has no export button, so:
 ```sh
 python3 -I normalize.py RAW_EXPORT.json OUT_DIR
 python3 -I download_images.py OUT_DIR/images RAW_EXPORT.json
-python3 -I publish.py RAW_EXPORT.json OUT_DIR --omit omit.txt --analysis WORK_DIR
-python3 -I analysis/render.py WORK_DIR OUT_DIR omit.txt
+python3 -I publish.py OUT_DIR/bookmarks.jsonl REPO_DIR --omit omit.txt --analysis WORK_DIR
+python3 -I analysis/render.py WORK_DIR REPO_DIR omit.txt
 node tests/export-harness.mjs export.js
 ```
 
@@ -74,13 +76,15 @@ The analysis steps in between (agents with the prompts in [analysis/prompts/](an
 
 **The bookmark order is a timeline.** Quora doesn't say when I saved something, but it lists bookmarks newest first. In 78% of random pairs, the one I saved later is also the newer answer, so the order works as a rough timeline of what I was into.
 
-**Summaries: 30 AI agents in parallel.** Each one read about 60 answers (and their images) and wrote a summary, a type (advice, story, fandom, humour...) and the main claims, each with a quote from the answer. A script then checks every quote character for character against the original text: all 1,989 matched. Some quirks: there's a limit of 20 agents at a time, one agent wrote a half-finished file before overwriting it, and several skipped images they were told to open. So a second pass of 8 agents redid the 147 answers that depend on images, opening 1,332 images in total, and it was allowed to take 56 claims from text inside images (marked as such, never as quotes). One agent also refused to summarise an answer that turned out to be explicit, which is how the 25th redaction got found.
+**Summaries: 30 AI agents in parallel.** Each one read about 60 answers (and their images) and wrote a summary, a type (advice, story, fandom, humour...) and the main claims, each with a quote from the answer. A script then checks every quote against the original text (ignoring differences in spacing, quote marks and formatting): all 1,989 matched. Some quirks: there's a limit of 20 agents at a time, one agent wrote a half-finished file before overwriting it, and several skipped images they were told to open. So a second pass of 8 agents redid the 147 answers that depend on images, opening 1,332 images in total, and it was allowed to take 56 claims from text inside images (marked as such, never as quotes). One agent also refused to summarise an answer that turned out to be explicit, which is how the 25th redaction got found.
 
-**A filter for platitudes.** Before any agent saw the data, one wrote down the 200 most predictable lessons you'd expect from Quora ("read books", "compound interest is powerful"...). Insights that only repeat one of those get marked as generic instead of being presented as a discovery. 15 of the 100 findings got that label.
+**A filter for platitudes.** Before any agent saw the data, one wrote down the 200 most predictable lessons you'd expect from Quora ("read books", "compound interest is powerful"...). The agents that wrote the findings were asked to flag the ones that only repeat those, and they flagged just 15. A separate check later flagged 27 as generic, including most of the strongest ones, so that's the label used now.
 
 **Categories, checked twice.** One agent read all 1,887 summaries and came up with 15 categories. A second agent, given only the category rules, sorted 200 random bookmarks on its own. They agreed on 88%, and most disagreements were about where "stories" ends.
 
-**Insights, checked three ways.** Agents grouped the 2,045 claims into ideas that at least 3 different authors made, then merged duplicates across categories: 100 findings and 6 themes. Support counts different authors and different questions, never upvotes, and shows when one author carries a finding. A different model then checked all 528 finding-to-answer links: 459 support, 65 partly, 4 don't (those were dropped). I also hand-checked 50 of them blind: none were wrong, and we agreed on 46.
+**Insights, checked three ways.** Agents grouped the 2,045 claims into ideas that at least 3 different authors made, then merged duplicates across categories: 100 findings and 6 themes. A different model then checked all 528 finding-to-answer links: 459 clearly support, 65 partly, 4 don't (dropped). Only clear support counts, each author counts once, and upvotes never count, which leaves 8 strong findings. The main Claude session also blind-checked 50 of those links (none wrong) and 25 summaries against their answers (all accurate). I haven't gone through them myself yet.
+
+**Then I had the whole thing reviewed, and it caught real bugs.** A separate agent went through the commit like a sceptical reviewer. It found that posts sharing someone else's answer were credited to the person who shared them, not the author, which skewed some author counts. It also found that one answer marked "not for reproduction" had slipped through via a share, and that "partly" support was being counted as full support, which inflated 6 of the 14 "strong" findings. It also caught summary numbers that didn't match the data and a claim that I had hand-checked something the AI had checked. All fixed.
 
 ## What's next
 

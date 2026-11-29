@@ -40,16 +40,18 @@
     344,
     369,
     381,
-    495,
     689,
-    708,
     1225,
     1362,
     1399,
     1410,
-    1457,
     1782,
     1873
+   ],
+   "partly": [
+    495,
+    708,
+    1457
    ],
    "dropped": [],
    "unlabelled": [],
@@ -57,20 +59,24 @@
     "supports": 13,
     "partly": 3
    },
-   "authors": 10,
-   "questions": 16,
+   "authors": 7,
+   "questions": 13,
    "top_author": [
     "Andrew Ferebee",
     7
    ],
-   "top_author_share": 0.44,
+   "top_author_share": 0.54,
    "in_field": 0,
    "claim_types": {
-    "anecdote": 6,
-    "empirical": 15,
-    "values": 19
+    "anecdote": 3,
+    "empirical": 9,
+    "values": 10
    },
-   "strength": "strong"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "sleep seven to eight hours",
+   "adds": "Below six hours impairment goes unnoticed; REM consolidates memory"
   },
   {
    "category": "self-improvement",
@@ -94,7 +100,7 @@
     1890
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F2",
    "support_checked": [
     132,
@@ -112,6 +118,7 @@
     1857,
     1890
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -126,11 +133,15 @@
    "top_author_share": 0.29,
    "in_field": 3,
    "claim_types": {
-    "empirical": 6,
-    "values": 23,
-    "anecdote": 7
+    "empirical": 5,
+    "values": 13,
+    "anecdote": 5
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "small daily improvements add up",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -159,7 +170,7 @@
    "against": [
     995
    ],
-   "generic": false,
+   "generic": true,
    "id": "F3",
    "support_checked": [
     132,
@@ -172,9 +183,11 @@
     1379,
     1454,
     1489,
-    1721,
     1743,
     1755
+   ],
+   "partly": [
+    1721
    ],
    "dropped": [],
    "unlabelled": [],
@@ -182,20 +195,24 @@
     "supports": 12,
     "partly": 1
    },
-   "authors": 12,
-   "questions": 13,
+   "authors": 11,
+   "questions": 12,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.15,
-   "in_field": 3,
+   "top_author_share": 0.17,
+   "in_field": 2,
    "claim_types": {
-    "empirical": 7,
-    "values": 17,
-    "anecdote": 6
+    "empirical": 6,
+    "values": 10,
+    "anecdote": 4
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "remove distractions from your environment",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -213,11 +230,13 @@
    "generic": false,
    "id": "F4",
    "support_checked": [
-    495,
     498,
     1073,
     1453,
     1721
+   ],
+   "partly": [
+    495
    ],
    "dropped": [],
    "unlabelled": [],
@@ -225,20 +244,21 @@
     "partly": 1,
     "supports": 4
    },
-   "authors": 5,
-   "questions": 4,
-   "top_author": [
-    "Rafael Eliassen",
-    1
-   ],
-   "top_author_share": 0.2,
+   "authors": 4,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 9,
+    "empirical": 3,
     "values": 1,
-    "anecdote": 2
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "multitasking is a myth; focus on one thing",
+   "adds": "Interruptions cost over 20 minutes to recover from"
   },
   {
    "category": "self-improvement",
@@ -266,6 +286,7 @@
     1889,
     1899
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -273,18 +294,19 @@
    },
    "authors": 7,
    "questions": 6,
-   "top_author": [
-    "Rabiya",
-    1
-   ],
-   "top_author_share": 0.14,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 8,
+    "values": 6,
     "empirical": 1,
     "anecdote": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "motivation fades; discipline stays",
+   "adds": "Motivational videos become procrastination; durable drive needs personal purpose"
   },
   {
    "category": "self-improvement",
@@ -306,6 +328,7 @@
     689,
     1193
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -313,18 +336,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "James Altucher",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
     "anecdote": 1,
-    "values": 5,
-    "empirical": 2
+    "values": 4,
+    "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -358,6 +382,7 @@
     1768,
     1889
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -372,10 +397,14 @@
    "top_author_share": 0.2,
    "in_field": 0,
    "claim_types": {
-    "anecdote": 4,
-    "values": 14
+    "anecdote": 2,
+    "values": 9
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "start before you feel ready",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -390,7 +419,7 @@
     1407
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F8",
    "support_checked": [
     313,
@@ -399,6 +428,7 @@
     1205,
     1407
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -406,17 +436,18 @@
    },
    "authors": 5,
    "questions": 5,
-   "top_author": [
-    "Keshav Yadav \ud83c\uddee\ud83c\uddf3",
-    1
-   ],
-   "top_author_share": 0.2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 11,
+    "values": 5,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "stop comparing yourself to others",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -448,14 +479,11 @@
    "generic": false,
    "id": "F9",
    "support_checked": [
-    6,
     205,
-    206,
     272,
     360,
     369,
     503,
-    589,
     1241,
     1346,
     1382,
@@ -464,26 +492,35 @@
     1418,
     1533
    ],
+   "partly": [
+    6,
+    206,
+    589
+   ],
    "dropped": [],
    "unlabelled": [],
    "labels": {
     "partly": 3,
     "supports": 12
    },
-   "authors": 12,
-   "questions": 14,
+   "authors": 9,
+   "questions": 11,
    "top_author": [
     "Andrew Ferebee",
     3
    ],
-   "top_author_share": 0.2,
+   "top_author_share": 0.25,
    "in_field": 4,
    "claim_types": {
-    "empirical": 7,
-    "anecdote": 2,
-    "values": 34
+    "anecdote": 1,
+    "values": 12,
+    "empirical": 5
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "pay yourself first",
+   "adds": "Automate saving; lifestyle expands; cash loses to inflation so invest"
   },
   {
    "category": "self-improvement",
@@ -521,8 +558,10 @@
     1245,
     1370,
     1633,
-    1774,
     1798
+   ],
+   "partly": [
+    1774
    ],
    "dropped": [],
    "unlabelled": [],
@@ -530,20 +569,21 @@
     "supports": 9,
     "partly": 1
    },
-   "authors": 10,
-   "questions": 10,
-   "top_author": [
-    "Sean Kernan",
-    1
-   ],
-   "top_author_share": 0.1,
-   "in_field": 5,
+   "authors": 9,
+   "questions": 9,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 4,
    "claim_types": {
-    "values": 11,
-    "anecdote": 10,
+    "values": 7,
+    "anecdote": 5,
     "empirical": 1
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "you are the average of the five people you spend most time with",
+   "adds": "Drafting effect, accountability; comparing with peers can erode confidence"
   },
   {
    "category": "self-improvement",
@@ -568,16 +608,18 @@
    "id": "F11",
    "support_checked": [
     79,
-    80,
     337,
     344,
     382,
     452,
-    573,
     812,
     1223,
     1382,
     1798
+   ],
+   "partly": [
+    80,
+    573
    ],
    "dropped": [],
    "unlabelled": [],
@@ -585,20 +627,24 @@
     "supports": 9,
     "partly": 2
    },
-   "authors": 9,
-   "questions": 11,
+   "authors": 8,
+   "questions": 9,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.18,
+   "top_author_share": 0.22,
    "in_field": 3,
    "claim_types": {
-    "values": 21,
-    "empirical": 7,
-    "anecdote": 4
+    "empirical": 6,
+    "values": 9,
+    "anecdote": 2
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "exercise regularly",
+   "adds": "About 30 minutes suffices; short on time exercise more"
   },
   {
    "category": "self-improvement",
@@ -614,14 +660,16 @@
     1721
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F12",
    "support_checked": [
     337,
     381,
-    404,
     524,
-    918,
+    918
+   ],
+   "partly": [
+    404,
     1721
    ],
    "dropped": [],
@@ -630,20 +678,24 @@
     "supports": 4,
     "partly": 2
    },
-   "authors": 6,
-   "questions": 6,
+   "authors": 3,
+   "questions": 4,
    "top_author": [
-    "Micha\u0142 Stawicki",
-    1
+    "Andrew Ferebee",
+    2
    ],
-   "top_author_share": 0.17,
-   "in_field": 2,
+   "top_author_share": 0.5,
+   "in_field": 1,
    "claim_types": {
-    "anecdote": 5,
-    "values": 4,
-    "empirical": 3
+    "anecdote": 2,
+    "empirical": 2,
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "start with just two minutes",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -663,19 +715,21 @@
     1906
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F13",
    "support_checked": [
     100,
     440,
-    604,
     784,
     855,
-    1114,
     1205,
     1343,
-    1460,
     1906
+   ],
+   "partly": [
+    604,
+    1114,
+    1460
    ],
    "dropped": [],
    "unlabelled": [],
@@ -683,20 +737,24 @@
     "supports": 7,
     "partly": 3
    },
-   "authors": 8,
-   "questions": 10,
+   "authors": 5,
+   "questions": 7,
    "top_author": [
     "James Altucher",
     3
    ],
-   "top_author_share": 0.3,
+   "top_author_share": 0.43,
    "in_field": 3,
    "claim_types": {
-    "values": 15,
+    "values": 6,
     "empirical": 5,
-    "anecdote": 2
+    "anecdote": 1
    },
-   "strength": "strong"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "read books",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -720,6 +778,7 @@
     1526,
     1831
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -727,17 +786,18 @@
    },
    "authors": 5,
    "questions": 3,
-   "top_author": [
-    "Dawn Amber",
-    1
-   ],
-   "top_author_share": 0.2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
     "empirical": 3,
-    "values": 9
+    "values": 5
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "start with the hardest task first",
+   "adds": "Pareto share of inputs; energy peaks hours after waking; automate rest"
   },
   {
    "category": "self-improvement",
@@ -762,19 +822,21 @@
     1738
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F15",
    "support_checked": [
-    20,
     382,
-    441,
     642,
     690,
     1058,
     1370,
     1414,
     1428,
-    1609,
+    1609
+   ],
+   "partly": [
+    20,
+    441,
     1738
    ],
    "dropped": [],
@@ -783,20 +845,24 @@
     "partly": 3,
     "supports": 8
    },
-   "authors": 10,
-   "questions": 11,
+   "authors": 7,
+   "questions": 8,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.18,
+   "top_author_share": 0.25,
    "in_field": 0,
    "claim_types": {
-    "empirical": 2,
-    "values": 15,
-    "anecdote": 8
+    "values": 8,
+    "anecdote": 5,
+    "empirical": 1
    },
-   "strength": "strong"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "happiness comes from within, not from things",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -816,6 +882,7 @@
     1706,
     1853
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -823,18 +890,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Parinay Kumar",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 3,
+    "empirical": 2,
     "values": 2,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -848,7 +916,7 @@
     1890
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F17",
    "support_checked": [
     327,
@@ -856,6 +924,7 @@
     573,
     1890
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -863,18 +932,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Andrew Ferebee",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
     "empirical": 2,
-    "values": 9,
+    "values": 4,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "start with just two minutes",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -893,12 +963,14 @@
    "generic": false,
    "id": "F18",
    "support_checked": [
-    778,
     1039,
     1370,
     1410,
     1422,
     1540
+   ],
+   "partly": [
+    778
    ],
    "dropped": [],
    "unlabelled": [],
@@ -906,19 +978,23 @@
     "partly": 1,
     "supports": 5
    },
-   "authors": 5,
-   "questions": 6,
+   "authors": 4,
+   "questions": 5,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.33,
+   "top_author_share": 0.4,
    "in_field": 0,
    "claim_types": {
-    "values": 7,
-    "anecdote": 7
+    "values": 4,
+    "anecdote": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "comfort zone is where growth dies",
+   "adds": "Cold showers and rejection practice build tolerance for ordinary difficulty"
   },
   {
    "category": "self-improvement",
@@ -937,8 +1013,10 @@
    "support_checked": [
     95,
     167,
-    1211,
     1235
+   ],
+   "partly": [
+    1211
    ],
    "dropped": [],
    "unlabelled": [],
@@ -946,19 +1024,19 @@
     "supports": 3,
     "partly": 1
    },
-   "authors": 4,
-   "questions": 4,
-   "top_author": [
-    "Riya Jindal",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 6,
-    "anecdote": 1
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "failure is a teacher, not the end",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -977,8 +1055,10 @@
    "support_checked": [
     248,
     484,
-    578,
     1132
+   ],
+   "partly": [
+    578
    ],
    "dropped": [],
    "unlabelled": [],
@@ -986,19 +1066,20 @@
     "supports": 3,
     "partly": 1
    },
-   "authors": 4,
-   "questions": 4,
-   "top_author": [
-    "Heath Weaver",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 8,
-    "empirical": 3
+    "empirical": 3,
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "emotional intelligence matters more than IQ",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -1021,16 +1102,18 @@
    "against": [
     1106
    ],
-   "generic": false,
+   "generic": true,
    "id": "F21",
    "support_checked": [
-    12,
     79,
     80,
     309,
-    604,
     691,
     803
+   ],
+   "partly": [
+    12,
+    604
    ],
    "dropped": [],
    "unlabelled": [],
@@ -1038,20 +1121,21 @@
     "partly": 2,
     "supports": 5
    },
-   "authors": 7,
-   "questions": 7,
-   "top_author": [
-    "Kiran Kumar",
-    1
-   ],
-   "top_author_share": 0.14,
+   "authors": 5,
+   "questions": 5,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 8,
-    "anecdote": 6,
-    "empirical": 2
+    "empirical": 2,
+    "values": 3,
+    "anecdote": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "follow your passion, or let passion follow mastery",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -1072,7 +1156,9 @@
    "support_checked": [
     36,
     303,
-    1422,
+    1422
+   ],
+   "partly": [
     1705
    ],
    "dropped": [],
@@ -1081,20 +1167,24 @@
     "supports": 3,
     "partly": 1
    },
-   "authors": 3,
-   "questions": 4,
+   "authors": 2,
+   "questions": 3,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.5,
+   "top_author_share": 0.67,
    "in_field": 0,
    "claim_types": {
-    "values": 5,
+    "values": 3,
     "empirical": 1,
-    "anecdote": 6
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "weak",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -1114,6 +1204,7 @@
     1225,
     1831
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1121,17 +1212,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Swanand Kadam",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 6,
+    "values": 3,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "plan your day the night before",
+   "adds": "Separating decision from doing removes in-the-moment deliberation"
   },
   {
    "category": "self-improvement",
@@ -1144,13 +1236,14 @@
     119
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F24",
    "support_checked": [
     119,
     337,
     617
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1158,18 +1251,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Sachidu Maleesha",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 3,
+    "empirical": 2,
     "anecdote": 1,
-    "values": 3
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "keep a journal",
+   "adds": null
   },
   {
    "category": "stories",
@@ -1197,7 +1291,6 @@
    "support_checked": [
     634,
     880,
-    1177,
     1334,
     1373,
     1448,
@@ -1205,26 +1298,30 @@
     1593,
     1889
    ],
+   "partly": [
+    1177
+   ],
    "dropped": [],
    "unlabelled": [],
    "labels": {
     "supports": 8,
     "partly": 1
    },
-   "authors": 9,
-   "questions": 9,
-   "top_author": [
-    "Angel Santiago",
-    1
-   ],
-   "top_author_share": 0.11,
+   "authors": 8,
+   "questions": 8,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 11,
-    "anecdote": 3,
+    "values": 7,
+    "anecdote": 2,
     "empirical": 1
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "life is short; don't waste it on regret",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -1238,7 +1335,7 @@
     1363
    ],
    "against": [],
-   "generic": true,
+   "generic": false,
    "id": "F26",
    "support_checked": [
     272,
@@ -1246,6 +1343,7 @@
     1363,
     1489
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1253,16 +1351,17 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Flavian Mwasi",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "values": 10
+    "values": 4
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -1284,6 +1383,7 @@
     1276,
     1731
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1291,16 +1391,17 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Elizabeth Collins",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 6
+    "values": 4
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "nobody is coming to save you; take responsibility",
+   "adds": null
   },
   {
    "category": "self-improvement",
@@ -1322,6 +1423,7 @@
     1328,
     1536
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1329,18 +1431,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Andrei \u0162aga",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 6,
+    "values": 3,
     "empirical": 1,
-    "anecdote": 2
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -1367,12 +1470,10 @@
     709
    ],
    "against": [],
-   "generic": true,
+   "generic": false,
    "id": "F29",
    "support_checked": [
     162,
-    259,
-    530,
     585,
     638,
     709,
@@ -1383,26 +1484,30 @@
     1403,
     1460
    ],
+   "partly": [
+    259,
+    530
+   ],
    "dropped": [],
    "unlabelled": [],
    "labels": {
     "supports": 10,
     "partly": 2
    },
-   "authors": 12,
-   "questions": 12,
-   "top_author": [
-    "Ria Rodriques",
-    1
-   ],
-   "top_author_share": 0.08,
+   "authors": 10,
+   "questions": 10,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 24,
-    "empirical": 4,
-    "anecdote": 1
+    "values": 10,
+    "empirical": 3
    },
-   "strength": "strong"
+   "strength": "strong",
+   "generic_by_writer": true,
+   "generic_check": "specific",
+   "baseline": "listen more than you speak",
+   "adds": "Talk about 40 percent, ask open questions; advice-seeking wins colleagues"
   },
   {
    "category": "self-improvement",
@@ -1424,6 +1529,7 @@
     1343,
     1362
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1431,18 +1537,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Sachin Jha",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 7,
-    "anecdote": 2,
+    "values": 4,
+    "anecdote": 1,
     "empirical": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "stop caring what others think",
+   "adds": null
   },
   {
    "category": "tech",
@@ -1459,10 +1566,12 @@
    "generic": false,
    "id": "F31",
    "support_checked": [
-    632,
     729,
     1196,
     1236
+   ],
+   "partly": [
+    632
    ],
    "dropped": [],
    "unlabelled": [],
@@ -1470,20 +1579,20 @@
     "partly": 1,
     "supports": 3
    },
-   "authors": 4,
-   "questions": 4,
-   "top_author": [
-    "Rana Ashish",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 6,
-    "anecdote": 1,
+    "empirical": 3,
     "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "tech",
@@ -1507,6 +1616,7 @@
     1572,
     1665
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1514,18 +1624,19 @@
    },
    "authors": 5,
    "questions": 5,
-   "top_author": [
-    "Rana Ashish",
-    1
-   ],
-   "top_author_share": 0.2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 3,
+    "empirical": 2,
     "anecdote": 1,
     "values": 4
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "tech",
@@ -1540,12 +1651,14 @@
     1092
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F33",
    "support_checked": [
     356,
     607,
-    750,
+    750
+   ],
+   "partly": [
     909,
     1092
    ],
@@ -1555,20 +1668,20 @@
     "supports": 3,
     "partly": 2
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Jyotsna Tiwary",
-    1
-   ],
-   "top_author_share": 0.2,
-   "in_field": 5,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 3,
    "claim_types": {
     "empirical": 1,
-    "values": 9,
-    "anecdote": 1
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "practice data structures and algorithms",
+   "adds": null
   },
   {
    "category": "career",
@@ -1601,17 +1714,19 @@
    "generic": false,
    "id": "F34",
    "support_checked": [
-    195,
     274,
-    280,
     293,
     294,
     316,
     354,
+    1772
+   ],
+   "partly": [
+    195,
+    280,
     356,
     531,
-    687,
-    1772
+    687
    ],
    "dropped": [],
    "unlabelled": [],
@@ -1619,20 +1734,23 @@
     "partly": 5,
     "supports": 6
    },
-   "authors": 10,
-   "questions": 11,
+   "authors": 5,
+   "questions": 6,
    "top_author": [
     "Dr. Balaji Viswanathan",
     2
    ],
-   "top_author_share": 0.18,
-   "in_field": 9,
+   "top_author_share": 0.33,
+   "in_field": 4,
    "claim_types": {
-    "values": 19,
-    "anecdote": 1,
-    "empirical": 7
+    "values": 5,
+    "empirical": 3
    },
-   "strength": "strong"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "skills matter more than degrees",
+   "adds": "About 5000 hours practice; rankings measure size; prestige dissent"
   },
   {
    "category": "science",
@@ -1653,6 +1771,7 @@
     865,
     1801
    ],
+   "partly": [],
    "dropped": [
     1124
    ],
@@ -1663,16 +1782,17 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Jon Therkildsen",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 5
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "science",
@@ -1691,6 +1811,7 @@
     46,
     67
    ],
+   "partly": [],
    "dropped": [
     1801
    ],
@@ -1701,16 +1822,17 @@
    },
    "authors": 2,
    "questions": 1,
-   "top_author": [
-    "Franklin Veaux",
-    1
-   ],
-   "top_author_share": 0.5,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 3
+    "empirical": 2
    },
-   "strength": "weak"
+   "strength": "weak",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "science",
@@ -1730,6 +1852,7 @@
     1338,
     1359
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1737,18 +1860,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Andrei \u0162aga",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
     "empirical": 3,
     "anecdote": 1,
     "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "science",
@@ -1768,6 +1892,7 @@
     914,
     1119
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1775,16 +1900,17 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Brandon R.",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "empirical": 4
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "education",
@@ -1797,13 +1923,14 @@
     1864
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F39",
    "support_checked": [
     302,
     681,
     1864
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1811,18 +1938,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Rohith Yadav",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 2,
-    "values": 6,
+    "empirical": 1,
+    "values": 2,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "teach others to learn better",
+   "adds": null
   },
   {
    "category": "education",
@@ -1848,6 +1976,7 @@
     1702,
     1864
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1855,18 +1984,19 @@
    },
    "authors": 6,
    "questions": 5,
-   "top_author": [
-    "Dr. Sargam Yadav",
-    1
-   ],
-   "top_author_share": 0.17,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 4,
    "claim_types": {
-    "values": 12,
-    "anecdote": 4,
-    "empirical": 2
+    "values": 5,
+    "anecdote": 3,
+    "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "practice previous years' papers",
+   "adds": "Cold practice exam first, analyse mistakes, self-test instead of rereading"
   },
   {
    "category": "education",
@@ -1883,10 +2013,12 @@
    "generic": false,
    "id": "F41",
    "support_checked": [
-    299,
     473,
     681,
     912
+   ],
+   "partly": [
+    299
    ],
    "dropped": [],
    "unlabelled": [],
@@ -1894,20 +2026,20 @@
     "partly": 1,
     "supports": 3
    },
-   "authors": 4,
-   "questions": 3,
-   "top_author": [
-    "Dr. Pranabesh Chakraborty",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 3,
    "claim_types": {
-    "empirical": 2,
-    "values": 7,
-    "anecdote": 1
+    "anecdote": 1,
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "quality of study hours matters more than quantity",
+   "adds": "50-on 10-off breaks; rest lets brain connect stuck problems"
   },
   {
    "category": "education",
@@ -1924,14 +2056,16 @@
    "against": [
     1341
    ],
-   "generic": false,
+   "generic": true,
    "id": "F42",
    "support_checked": [
     576,
     708,
     1537,
-    1578,
     1757
+   ],
+   "partly": [
+    1578
    ],
    "dropped": [],
    "unlabelled": [],
@@ -1939,20 +2073,21 @@
     "supports": 4,
     "partly": 1
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Anshul Agarwal",
-    1
-   ],
-   "top_author_share": 0.2,
-   "in_field": 2,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 1,
    "claim_types": {
-    "values": 4,
     "anecdote": 3,
+    "values": 2,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "an exam does not define your life",
+   "adds": null
   },
   {
    "category": "education",
@@ -1968,7 +2103,7 @@
     1807
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F43",
    "support_checked": [
     363,
@@ -1978,6 +2113,7 @@
     1594,
     1807
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -1985,17 +2121,18 @@
    },
    "authors": 6,
    "questions": 6,
-   "top_author": [
-    "Aniket Singh",
-    1
-   ],
-   "top_author_share": 0.17,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 4,
    "claim_types": {
     "values": 4,
-    "anecdote": 7
+    "anecdote": 4
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "it is never too late to start preparing",
+   "adds": null
   },
   {
    "category": "education",
@@ -2010,13 +2147,14 @@
    "against": [
     1599
    ],
-   "generic": true,
+   "generic": false,
    "id": "F44",
    "support_checked": [
     402,
     706,
     1224
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2024,17 +2162,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Ayush Chauhan",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "anecdote": 3,
-    "values": 3
+    "anecdote": 2,
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "education",
@@ -2054,6 +2193,7 @@
     1775,
     1865
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2061,17 +2201,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Yuvraj Gagneja",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
     "values": 1,
     "anecdote": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "education",
@@ -2095,6 +2236,7 @@
     350,
     989
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2102,18 +2244,19 @@
    },
    "authors": 5,
    "questions": 5,
-   "top_author": [
-    "Ayussh Sanghi",
-    1
-   ],
-   "top_author_share": 0.2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 5,
    "claim_types": {
-    "values": 5,
     "anecdote": 2,
+    "values": 3,
     "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "education",
@@ -2140,7 +2283,9 @@
     986,
     1270,
     1316,
-    1376,
+    1376
+   ],
+   "partly": [
     1704
    ],
    "dropped": [],
@@ -2149,18 +2294,19 @@
     "supports": 7,
     "partly": 1
    },
-   "authors": 8,
-   "questions": 6,
-   "top_author": [
-    "Parmveer Singh Sandhu",
-    1
-   ],
-   "top_author_share": 0.12,
+   "authors": 7,
+   "questions": 5,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 15
+    "empirical": 7
    },
-   "strength": "strong"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "education",
@@ -2182,6 +2328,7 @@
     1702,
     1864
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2189,18 +2336,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Arpit Sharma",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "values": 4,
-    "anecdote": 3,
-    "empirical": 2
+    "values": 2,
+    "anecdote": 2,
+    "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "NCERT is the bible for JEE/NEET",
+   "adds": "Start from simpler book; avoid piling materials; UPSC optionals need depth"
   },
   {
    "category": "health",
@@ -2225,8 +2373,10 @@
     239,
     307,
     666,
-    1120,
     1219
+   ],
+   "partly": [
+    1120
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2234,20 +2384,20 @@
     "supports": 6,
     "partly": 1
    },
-   "authors": 7,
-   "questions": 7,
-   "top_author": [
-    "Rumi",
-    1
-   ],
-   "top_author_share": 0.14,
-   "in_field": 4,
+   "authors": 6,
+   "questions": 6,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 3,
    "claim_types": {
-    "anecdote": 5,
-    "empirical": 7,
-    "values": 1
+    "anecdote": 4,
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "health",
@@ -2269,6 +2419,7 @@
     863,
     1126
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2276,18 +2427,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Joseph Bullock",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 5,
+    "empirical": 2,
     "values": 1,
-    "anecdote": 3
+    "anecdote": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "calories in versus calories out",
+   "adds": "Deficit of 20-25 percent; few kilograms a month; no spot reduction"
   },
   {
    "category": "health",
@@ -2307,6 +2459,7 @@
     1007,
     1789
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2314,18 +2467,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Anubhav Jain",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 2,
+    "empirical": 1,
     "values": 1,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "money",
@@ -2353,6 +2507,7 @@
     776,
     1364
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2368,10 +2523,14 @@
    "in_field": 3,
    "claim_types": {
     "empirical": 2,
-    "values": 14,
+    "values": 7,
     "anecdote": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "salary alone won't make you rich",
+   "adds": "Leverage: owners scale and passive income decouples earnings from hours"
   },
   {
    "category": "money",
@@ -2397,6 +2556,7 @@
     1261,
     1418
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2411,10 +2571,14 @@
    "top_author_share": 0.5,
    "in_field": 6,
    "claim_types": {
-    "empirical": 10,
-    "values": 5
+    "empirical": 6,
+    "values": 4
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "compound interest is powerful",
+   "adds": null
   },
   {
    "category": "money",
@@ -2436,9 +2600,11 @@
     153,
     270,
     290,
-    393,
     1274,
     1326
+   ],
+   "partly": [
+    393
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2447,19 +2613,23 @@
     "partly": 1
    },
    "authors": 3,
-   "questions": 6,
+   "questions": 5,
    "top_author": [
     "Adam Fayed",
-    4
+    3
    ],
-   "top_author_share": 0.67,
-   "in_field": 5,
+   "top_author_share": 0.6,
+   "in_field": 4,
    "claim_types": {
-    "empirical": 9,
-    "values": 8,
+    "empirical": 4,
+    "values": 3,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "don't try to time the market",
+   "adds": "Failure is behavioural: panic-selling, impatience, not knowledge"
   },
   {
    "category": "money",
@@ -2484,6 +2654,7 @@
     1241,
     1418
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2498,10 +2669,14 @@
    "top_author_share": 0.5,
    "in_field": 4,
    "claim_types": {
-    "empirical": 5,
-    "values": 7
+    "empirical": 3,
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "don't keep up with the Joneses",
+   "adds": "Raises convert to housing/car upgrades; income-versus-cost dissent"
   },
   {
    "category": "money",
@@ -2521,6 +2696,7 @@
     1241,
     1326
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2528,18 +2704,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Andrew Ferebee",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 9,
+    "values": 3,
     "empirical": 1,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "build an emergency fund",
+   "adds": "Cash to avoid borrowing; disagreement on size"
   },
   {
    "category": "money",
@@ -2558,8 +2735,10 @@
    "support_checked": [
     23,
     656,
-    1074,
     1353
+   ],
+   "partly": [
+    1074
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2567,20 +2746,21 @@
     "supports": 3,
     "partly": 1
    },
-   "authors": 4,
-   "questions": 4,
-   "top_author": [
-    "Rahul Sharma",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "anecdote": 6,
+    "anecdote": 2,
     "values": 2,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "money",
@@ -2600,9 +2780,11 @@
    "support_checked": [
     234,
     1003,
-    1244,
     1546,
     1662
+   ],
+   "partly": [
+    1244
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2610,19 +2792,20 @@
     "supports": 4,
     "partly": 1
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Kalyan Karki",
-    1
-   ],
-   "top_author_share": 0.2,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 3,
+    "empirical": 2,
     "anecdote": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "money",
@@ -2642,6 +2825,7 @@
     991,
     1761
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2649,17 +2833,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Andrew Ferebee",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 4,
-    "empirical": 1
+    "empirical": 1,
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "money",
@@ -2679,6 +2864,7 @@
     1163,
     1353
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2686,18 +2872,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Eric Rodriguez",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "values": 3,
+    "values": 2,
     "empirical": 2,
-    "anecdote": 3
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "money",
@@ -2719,6 +2906,7 @@
     867,
     1220
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -2726,17 +2914,18 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Dr. Balaji Viswanathan",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 4,
    "claim_types": {
-    "values": 7,
+    "values": 4,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "money",
@@ -2754,11 +2943,13 @@
    "generic": true,
    "id": "F62",
    "support_checked": [
-    82,
     1220,
     1383,
     1437,
     1900
+   ],
+   "partly": [
+    82
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2766,20 +2957,21 @@
     "partly": 1,
     "supports": 4
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Kailash Namata",
-    1
-   ],
-   "top_author_share": 0.2,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 8,
     "anecdote": 2,
+    "values": 3,
     "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "invest in yourself first",
+   "adds": null
   },
   {
    "category": "psychology",
@@ -2808,10 +3000,12 @@
     253,
     437,
     585,
-    673,
     827,
     1493,
     1551
+   ],
+   "partly": [
+    673
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2819,20 +3013,21 @@
     "supports": 7,
     "partly": 1
    },
-   "authors": 8,
-   "questions": 8,
-   "top_author": [
-    "Andrew Ferebee",
-    1
-   ],
-   "top_author_share": 0.12,
+   "authors": 7,
+   "questions": 7,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 15,
+    "values": 5,
     "empirical": 1,
-    "anecdote": 3
+    "anecdote": 2
    },
-   "strength": "strong"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "relationships",
@@ -2855,12 +3050,14 @@
    "support_checked": [
     257,
     676,
-    683,
     979,
     1012,
-    1333,
     1465,
     1661
+   ],
+   "partly": [
+    683,
+    1333
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2868,20 +3065,24 @@
     "supports": 6,
     "partly": 2
    },
-   "authors": 7,
-   "questions": 8,
+   "authors": 5,
+   "questions": 6,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.25,
+   "top_author_share": 0.33,
    "in_field": 3,
    "claim_types": {
-    "values": 13,
+    "values": 6,
     "empirical": 1,
-    "anecdote": 4
+    "anecdote": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "don't chase people",
+   "adds": "Eagerness signals fear of not being enough; less invested partner holds power"
   },
   {
    "category": "relationships",
@@ -2898,16 +3099,18 @@
     1661
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F65",
    "support_checked": [
     688,
-    1333,
     1355,
     1467,
     1491,
     1523,
     1661
+   ],
+   "partly": [
+    1333
    ],
    "dropped": [],
    "unlabelled": [],
@@ -2915,19 +3118,20 @@
     "supports": 6,
     "partly": 1
    },
-   "authors": 7,
-   "questions": 6,
-   "top_author": [
-    "Marie Lyn",
-    1
-   ],
-   "top_author_share": 0.14,
+   "authors": 6,
+   "questions": 5,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
     "anecdote": 5,
-    "values": 4
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "small gestures matter more than grand ones",
+   "adds": null
   },
   {
    "category": "relationships",
@@ -2947,8 +3151,10 @@
    "support_checked": [
     58,
     485,
-    574,
     676
+   ],
+   "partly": [
+    574
    ],
    "dropped": [
     127
@@ -2959,19 +3165,23 @@
     "no": 1,
     "partly": 1
    },
-   "authors": 3,
-   "questions": 4,
+   "authors": 2,
+   "questions": 3,
    "top_author": [
     "Andrew Ferebee",
     2
    ],
-   "top_author_share": 0.5,
+   "top_author_share": 0.67,
    "in_field": 1,
    "claim_types": {
-    "empirical": 4,
-    "values": 5
+    "empirical": 3,
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "weak",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "relationships",
@@ -2993,6 +3203,7 @@
     1462,
     1466
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3000,18 +3211,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Zipho Tefu",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "anecdote": 4,
-    "values": 5,
+    "anecdote": 3,
+    "values": 3,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "relationships",
@@ -3031,6 +3243,7 @@
     928,
     1257
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3038,17 +3251,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Katta.sushmitha",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 6,
+    "values": 2,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "relationships",
@@ -3077,6 +3291,7 @@
     1804,
     1859
    ],
+   "partly": [],
    "dropped": [
     1415
    ],
@@ -3087,17 +3302,18 @@
    },
    "authors": 6,
    "questions": 6,
-   "top_author": [
-    "McKayla Kennedy",
-    1
-   ],
-   "top_author_share": 0.17,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
     "values": 2,
-    "anecdote": 5
+    "anecdote": 4
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "relationships",
@@ -3113,15 +3329,17 @@
     1732
    ],
    "against": [],
-   "generic": false,
+   "generic": true,
    "id": "F70",
    "support_checked": [
-    353,
     875,
     1344,
     1446,
-    1583,
     1732
+   ],
+   "partly": [
+    353,
+    1583
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3129,19 +3347,20 @@
     "partly": 2,
     "supports": 4
    },
-   "authors": 6,
-   "questions": 6,
-   "top_author": [
-    "Ellen Margaret",
-    1
-   ],
-   "top_author_share": 0.17,
-   "in_field": 1,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 0,
    "claim_types": {
-    "values": 6,
-    "anecdote": 4
+    "anecdote": 4,
+    "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "generic",
+   "baseline": "communication is the key to a relationship",
+   "adds": null
   },
   {
    "category": "relationships",
@@ -3157,9 +3376,11 @@
    "generic": false,
    "id": "F71",
    "support_checked": [
-    1065,
     1242,
     1339
+   ],
+   "partly": [
+    1065
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3167,18 +3388,19 @@
     "partly": 1,
     "supports": 2
    },
-   "authors": 3,
-   "questions": 3,
-   "top_author": [
-    "Anubhav Jain",
-    1
-   ],
-   "top_author_share": 0.33,
+   "authors": 2,
+   "questions": 2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 4
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "weak",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "relationships",
@@ -3198,6 +3420,7 @@
     761,
     1216
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3205,17 +3428,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Kathleen Stevenson",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 5,
+    "values": 2,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "stories",
@@ -3237,6 +3461,7 @@
     1787,
     1868
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3244,17 +3469,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Ann McConnell",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "anecdote": 4,
+    "anecdote": 3,
     "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "be kind; everyone is fighting a battle you know nothing about",
+   "adds": null
   },
   {
    "category": "stories",
@@ -3277,8 +3503,10 @@
     1082,
     1334,
     1348,
-    1479,
     1874
+   ],
+   "partly": [
+    1479
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3286,19 +3514,20 @@
     "supports": 5,
     "partly": 1
    },
-   "authors": 6,
-   "questions": 6,
-   "top_author": [
-    "Linda Farquhar",
-    1
-   ],
-   "top_author_share": 0.17,
+   "authors": 5,
+   "questions": 5,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "anecdote": 7,
+    "anecdote": 5,
     "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "stories",
@@ -3316,11 +3545,13 @@
    "generic": false,
    "id": "F75",
    "support_checked": [
-    322,
     739,
     785,
     1562,
     1819
+   ],
+   "partly": [
+    322
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3328,20 +3559,21 @@
     "partly": 1,
     "supports": 4
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Siddhant Chimankar",
-    1
-   ],
-   "top_author_share": 0.2,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "anecdote": 5,
     "empirical": 1,
+    "anecdote": 3,
     "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "stories",
@@ -3367,6 +3599,7 @@
     1855,
     1868
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3374,18 +3607,19 @@
    },
    "authors": 6,
    "questions": 6,
-   "top_author": [
-    "RISHI SONI",
-    1
-   ],
-   "top_author_share": 0.17,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
     "values": 1,
-    "anecdote": 6,
+    "anecdote": 4,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "stories",
@@ -3414,7 +3648,9 @@
     1040,
     1616,
     1621,
-    1660,
+    1660
+   ],
+   "partly": [
     1720
    ],
    "dropped": [],
@@ -3423,19 +3659,20 @@
     "supports": 5,
     "partly": 1
    },
-   "authors": 6,
-   "questions": 6,
-   "top_author": [
-    "Josyula Susmitha",
-    1
-   ],
-   "top_author_share": 0.17,
+   "authors": 5,
+   "questions": 5,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
     "anecdote": 4,
-    "values": 3
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3455,6 +3692,7 @@
     550,
     715
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3462,18 +3700,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Anna Guze",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 4,
-    "values": 1,
-    "anecdote": 3
+    "empirical": 2,
+    "anecdote": 2,
+    "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "mirroring builds rapport",
+   "adds": "Naming emotion lowers tension, works on hostile people"
   },
   {
    "category": "psychology",
@@ -3494,9 +3733,11 @@
    "support_checked": [
     108,
     550,
-    553,
     715,
-    1115,
+    1115
+   ],
+   "partly": [
+    553,
     1166
    ],
    "dropped": [],
@@ -3505,20 +3746,21 @@
     "supports": 4,
     "partly": 2
    },
-   "authors": 6,
-   "questions": 5,
-   "top_author": [
-    "Joshua Simpson",
-    1
-   ],
-   "top_author_share": 0.17,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "empirical": 4,
-    "values": 4,
-    "anecdote": 7
+    "empirical": 2,
+    "anecdote": 3,
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "don't argue to win; seek to understand",
+   "adds": "Ask what not why, and not but; small agreed steps"
   },
   {
    "category": "psychology",
@@ -3538,6 +3780,7 @@
     1464,
     1750
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3545,18 +3788,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Edison",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 4,
-    "values": 1,
-    "anecdote": 1
+    "empirical": 3,
+    "anecdote": 1,
+    "values": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "silence makes people uncomfortable, so they fill it",
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3576,6 +3820,7 @@
     585,
     1089
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3583,18 +3828,19 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Erick Diaz",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 6,
     "anecdote": 1,
+    "values": 3,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3611,10 +3857,12 @@
    "generic": false,
    "id": "F82",
    "support_checked": [
-    482,
     650,
     981,
     1234
+   ],
+   "partly": [
+    482
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3622,19 +3870,19 @@
     "partly": 1,
     "supports": 3
    },
-   "authors": 4,
-   "questions": 4,
-   "top_author": [
-    "Srinath Nalluri",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 3,
    "claim_types": {
-    "anecdote": 1,
-    "empirical": 8
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3651,10 +3899,12 @@
    "generic": false,
    "id": "F83",
    "support_checked": [
-    44,
     640,
     650,
     715
+   ],
+   "partly": [
+    44
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3662,19 +3912,20 @@
     "partly": 1,
     "supports": 3
    },
-   "authors": 4,
-   "questions": 4,
-   "top_author": [
-    "Jean-Marie Valheur",
-    1
-   ],
-   "top_author_share": 0.25,
+   "authors": 3,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "anecdote": 4,
-    "empirical": 6
+    "empirical": 2,
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3694,6 +3945,7 @@
     640,
     1820
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3701,16 +3953,17 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Tomas McIntee",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 6
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3729,10 +3982,12 @@
    "id": "F85",
    "support_checked": [
     179,
-    1115,
     1403,
     1475,
     1584
+   ],
+   "partly": [
+    1115
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3740,20 +3995,21 @@
     "supports": 4,
     "partly": 1
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Omar Delawar",
-    1
-   ],
-   "top_author_share": 0.2,
-   "in_field": 1,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 0,
    "claim_types": {
-    "values": 5,
     "empirical": 2,
-    "anecdote": 6
+    "values": 3,
+    "anecdote": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "psychology",
@@ -3773,6 +4029,7 @@
     623,
     1431
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3780,17 +4037,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Sneha Pansari",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 5,
-    "anecdote": 2
+    "empirical": 2,
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "specific",
+   "baseline": "body language speaks louder than words",
+   "adds": "Specific hard-to-fake cues: feet direction, gesturing, pulling away"
   },
   {
    "category": "psychology",
@@ -3807,8 +4065,10 @@
    "id": "F87",
    "support_checked": [
     507,
-    1438,
     1895
+   ],
+   "partly": [
+    1438
    ],
    "dropped": [],
    "unlabelled": [],
@@ -3816,19 +4076,20 @@
     "supports": 2,
     "partly": 1
    },
-   "authors": 3,
-   "questions": 3,
-   "top_author": [
-    "Iva Izabela Miholic",
-    1
-   ],
-   "top_author_share": 0.33,
-   "in_field": 2,
+   "authors": 2,
+   "questions": 2,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 1,
    "claim_types": {
-    "values": 4,
-    "anecdote": 1
+    "anecdote": 1,
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "weak",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "love yourself before you can love others",
+   "adds": null
   },
   {
    "category": "society",
@@ -3850,6 +4111,7 @@
     1699,
     1719
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3857,18 +4119,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Praveen SV",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
     "empirical": 2,
     "anecdote": 1,
-    "values": 3
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "society",
@@ -3889,7 +4152,9 @@
     965,
     1202,
     1681,
-    1730,
+    1730
+   ],
+   "partly": [
     1744
    ],
    "dropped": [],
@@ -3898,19 +4163,20 @@
     "supports": 4,
     "partly": 1
    },
-   "authors": 5,
-   "questions": 5,
-   "top_author": [
-    "Krishna Suryakanth",
-    1
-   ],
-   "top_author_share": 0.2,
+   "authors": 4,
+   "questions": 4,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 4,
-    "anecdote": 2
+    "values": 3,
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "society",
@@ -3933,6 +4199,7 @@
     725,
     1433
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3940,17 +4207,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Adarsh Gupta",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "values": 4,
+    "values": 3,
     "empirical": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "society",
@@ -3970,6 +4238,7 @@
     1301,
     1319
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -3977,16 +4246,17 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Balaji N",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 5
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "society",
@@ -4003,7 +4273,9 @@
    "id": "F92",
    "support_checked": [
     227,
-    1045,
+    1045
+   ],
+   "partly": [
     1627
    ],
    "dropped": [],
@@ -4012,18 +4284,19 @@
     "supports": 2,
     "partly": 1
    },
-   "authors": 3,
-   "questions": 3,
-   "top_author": [
-    "Azher Mohammad",
-    1
-   ],
-   "top_author_share": 0.33,
+   "authors": 2,
+   "questions": 2,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "values": 6
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "weak",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "society",
@@ -4045,6 +4318,7 @@
     1240,
     1735
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -4052,17 +4326,18 @@
    },
    "authors": 4,
    "questions": 3,
-   "top_author": [
-    "Sumiteshwar Choudhary",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
-    "empirical": 9,
+    "empirical": 3,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "career",
@@ -4082,6 +4357,7 @@
     243,
     869
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -4089,17 +4365,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Jeshua Aswin",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 2,
    "claim_types": {
-    "values": 6,
-    "empirical": 2
+    "empirical": 1,
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "career",
@@ -4121,6 +4398,7 @@
     1250,
     1423
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -4128,17 +4406,18 @@
    },
    "authors": 3,
    "questions": 2,
-   "top_author": [
-    "Adam Bergen",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
     "empirical": 1,
-    "values": 8
+    "values": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": true,
+   "generic_check": "generic",
+   "baseline": "company loyalty is rarely rewarded",
+   "adds": null
   },
   {
    "category": "career",
@@ -4162,6 +4441,7 @@
     1424,
     1504
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -4169,18 +4449,19 @@
    },
    "authors": 4,
    "questions": 4,
-   "top_author": [
-    "Adam Bergen",
-    1
-   ],
-   "top_author_share": 0.25,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 1,
    "claim_types": {
     "empirical": 1,
-    "values": 4,
-    "anecdote": 5
+    "values": 3,
+    "anecdote": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "career",
@@ -4197,7 +4478,9 @@
    "id": "F97",
    "support_checked": [
     51,
-    189,
+    189
+   ],
+   "partly": [
     805
    ],
    "dropped": [],
@@ -4206,19 +4489,20 @@
     "supports": 2,
     "partly": 1
    },
-   "authors": 3,
-   "questions": 3,
-   "top_author": [
-    "Vishan Pratap",
-    1
-   ],
-   "top_author_share": 0.33,
-   "in_field": 2,
+   "authors": 2,
+   "questions": 2,
+   "top_author": null,
+   "top_author_share": null,
+   "in_field": 1,
    "claim_types": {
-    "values": 2,
-    "anecdote": 2
+    "values": 1,
+    "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "weak",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "career",
@@ -4238,6 +4522,7 @@
     475,
     921
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -4245,17 +4530,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Arun Kumar",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 3,
    "claim_types": {
-    "values": 4,
-    "anecdote": 3
+    "anecdote": 2,
+    "values": 2
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "pop-culture",
@@ -4274,8 +4560,10 @@
    "support_checked": [
     111,
     157,
-    200,
     390
+   ],
+   "partly": [
+    200
    ],
    "dropped": [],
    "unlabelled": [],
@@ -4284,18 +4572,18 @@
     "partly": 1
    },
    "authors": 3,
-   "questions": 4,
-   "top_author": [
-    "Manav Sethi",
-    2
-   ],
-   "top_author_share": 0.5,
+   "questions": 3,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
-    "empirical": 4,
-    "anecdote": 1
+    "empirical": 3
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   },
   {
    "category": "pop-culture",
@@ -4315,6 +4603,7 @@
     1253,
     1649
    ],
+   "partly": [],
    "dropped": [],
    "unlabelled": [],
    "labels": {
@@ -4322,17 +4611,18 @@
    },
    "authors": 3,
    "questions": 3,
-   "top_author": [
-    "Zaisha Malik",
-    1
-   ],
-   "top_author_share": 0.33,
+   "top_author": null,
+   "top_author_share": null,
    "in_field": 0,
    "claim_types": {
     "empirical": 3,
     "anecdote": 1
    },
-   "strength": "moderate"
+   "strength": "moderate",
+   "generic_by_writer": false,
+   "generic_check": "novel",
+   "baseline": null,
+   "adds": null
   }
  ],
  "meta_themes": [

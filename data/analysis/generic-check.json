@@ -1,0 +1,377 @@
+{
+ "labels": {
+  "F1": {
+   "label": "specific",
+   "baseline": "sleep seven to eight hours",
+   "adds": "Below six hours impairment goes unnoticed; REM consolidates memory"
+  },
+  "F2": {
+   "label": "generic",
+   "baseline": "small daily improvements add up"
+  },
+  "F3": {
+   "label": "generic",
+   "baseline": "remove distractions from your environment"
+  },
+  "F4": {
+   "label": "specific",
+   "baseline": "multitasking is a myth; focus on one thing",
+   "adds": "Interruptions cost over 20 minutes to recover from"
+  },
+  "F5": {
+   "label": "specific",
+   "baseline": "motivation fades; discipline stays",
+   "adds": "Motivational videos become procrastination; durable drive needs personal purpose"
+  },
+  "F6": {
+   "label": "novel"
+  },
+  "F7": {
+   "label": "generic",
+   "baseline": "start before you feel ready"
+  },
+  "F8": {
+   "label": "generic",
+   "baseline": "stop comparing yourself to others"
+  },
+  "F9": {
+   "label": "specific",
+   "baseline": "pay yourself first",
+   "adds": "Automate saving; lifestyle expands; cash loses to inflation so invest"
+  },
+  "F10": {
+   "label": "specific",
+   "baseline": "you are the average of the five people you spend most time with",
+   "adds": "Drafting effect, accountability; comparing with peers can erode confidence"
+  },
+  "F11": {
+   "label": "specific",
+   "baseline": "exercise regularly",
+   "adds": "About 30 minutes suffices; short on time exercise more"
+  },
+  "F12": {
+   "label": "generic",
+   "baseline": "start with just two minutes"
+  },
+  "F13": {
+   "label": "generic",
+   "baseline": "read books"
+  },
+  "F14": {
+   "label": "specific",
+   "baseline": "start with the hardest task first",
+   "adds": "Pareto share of inputs; energy peaks hours after waking; automate rest"
+  },
+  "F15": {
+   "label": "generic",
+   "baseline": "happiness comes from within, not from things"
+  },
+  "F16": {
+   "label": "novel"
+  },
+  "F17": {
+   "label": "generic",
+   "baseline": "start with just two minutes"
+  },
+  "F18": {
+   "label": "specific",
+   "baseline": "comfort zone is where growth dies",
+   "adds": "Cold showers and rejection practice build tolerance for ordinary difficulty"
+  },
+  "F19": {
+   "label": "generic",
+   "baseline": "failure is a teacher, not the end"
+  },
+  "F20": {
+   "label": "generic",
+   "baseline": "emotional intelligence matters more than IQ"
+  },
+  "F21": {
+   "label": "generic",
+   "baseline": "follow your passion, or let passion follow mastery"
+  },
+  "F22": {
+   "label": "novel"
+  },
+  "F23": {
+   "label": "specific",
+   "baseline": "plan your day the night before",
+   "adds": "Separating decision from doing removes in-the-moment deliberation"
+  },
+  "F24": {
+   "label": "generic",
+   "baseline": "keep a journal"
+  },
+  "F25": {
+   "label": "generic",
+   "baseline": "life is short; don't waste it on regret"
+  },
+  "F26": {
+   "label": "novel"
+  },
+  "F27": {
+   "label": "generic",
+   "baseline": "nobody is coming to save you; take responsibility"
+  },
+  "F28": {
+   "label": "novel"
+  },
+  "F29": {
+   "label": "specific",
+   "baseline": "listen more than you speak",
+   "adds": "Talk about 40 percent, ask open questions; advice-seeking wins colleagues"
+  },
+  "F30": {
+   "label": "generic",
+   "baseline": "stop caring what others think"
+  },
+  "F31": {
+   "label": "novel"
+  },
+  "F32": {
+   "label": "novel"
+  },
+  "F33": {
+   "label": "generic",
+   "baseline": "practice data structures and algorithms"
+  },
+  "F34": {
+   "label": "specific",
+   "baseline": "skills matter more than degrees",
+   "adds": "About 5000 hours practice; rankings measure size; prestige dissent"
+  },
+  "F35": {
+   "label": "novel"
+  },
+  "F36": {
+   "label": "novel"
+  },
+  "F37": {
+   "label": "novel"
+  },
+  "F38": {
+   "label": "novel"
+  },
+  "F39": {
+   "label": "generic",
+   "baseline": "teach others to learn better"
+  },
+  "F40": {
+   "label": "specific",
+   "baseline": "practice previous years' papers",
+   "adds": "Cold practice exam first, analyse mistakes, self-test instead of rereading"
+  },
+  "F41": {
+   "label": "specific",
+   "baseline": "quality of study hours matters more than quantity",
+   "adds": "50-on 10-off breaks; rest lets brain connect stuck problems"
+  },
+  "F42": {
+   "label": "generic",
+   "baseline": "an exam does not define your life"
+  },
+  "F43": {
+   "label": "generic",
+   "baseline": "it is never too late to start preparing"
+  },
+  "F44": {
+   "label": "novel"
+  },
+  "F45": {
+   "label": "novel"
+  },
+  "F46": {
+   "label": "novel"
+  },
+  "F47": {
+   "label": "novel"
+  },
+  "F48": {
+   "label": "specific",
+   "baseline": "NCERT is the bible for JEE/NEET",
+   "adds": "Start from simpler book; avoid piling materials; UPSC optionals need depth"
+  },
+  "F49": {
+   "label": "novel"
+  },
+  "F50": {
+   "label": "specific",
+   "baseline": "calories in versus calories out",
+   "adds": "Deficit of 20-25 percent; few kilograms a month; no spot reduction"
+  },
+  "F51": {
+   "label": "novel"
+  },
+  "F52": {
+   "label": "specific",
+   "baseline": "salary alone won't make you rich",
+   "adds": "Leverage: owners scale and passive income decouples earnings from hours"
+  },
+  "F53": {
+   "label": "generic",
+   "baseline": "compound interest is powerful"
+  },
+  "F54": {
+   "label": "specific",
+   "baseline": "don't try to time the market",
+   "adds": "Failure is behavioural: panic-selling, impatience, not knowledge"
+  },
+  "F55": {
+   "label": "specific",
+   "baseline": "don't keep up with the Joneses",
+   "adds": "Raises convert to housing/car upgrades; income-versus-cost dissent"
+  },
+  "F56": {
+   "label": "specific",
+   "baseline": "build an emergency fund",
+   "adds": "Cash to avoid borrowing; disagreement on size"
+  },
+  "F57": {
+   "label": "novel"
+  },
+  "F58": {
+   "label": "novel"
+  },
+  "F59": {
+   "label": "novel"
+  },
+  "F60": {
+   "label": "novel"
+  },
+  "F61": {
+   "label": "novel"
+  },
+  "F62": {
+   "label": "generic",
+   "baseline": "invest in yourself first"
+  },
+  "F63": {
+   "label": "novel"
+  },
+  "F64": {
+   "label": "specific",
+   "baseline": "don't chase people",
+   "adds": "Eagerness signals fear of not being enough; less invested partner holds power"
+  },
+  "F65": {
+   "label": "generic",
+   "baseline": "small gestures matter more than grand ones"
+  },
+  "F66": {
+   "label": "novel"
+  },
+  "F67": {
+   "label": "novel"
+  },
+  "F68": {
+   "label": "novel"
+  },
+  "F69": {
+   "label": "novel"
+  },
+  "F70": {
+   "label": "generic",
+   "baseline": "communication is the key to a relationship"
+  },
+  "F71": {
+   "label": "novel"
+  },
+  "F72": {
+   "label": "novel"
+  },
+  "F73": {
+   "label": "generic",
+   "baseline": "be kind; everyone is fighting a battle you know nothing about"
+  },
+  "F74": {
+   "label": "novel"
+  },
+  "F75": {
+   "label": "novel"
+  },
+  "F76": {
+   "label": "novel"
+  },
+  "F77": {
+   "label": "novel"
+  },
+  "F78": {
+   "label": "specific",
+   "baseline": "mirroring builds rapport",
+   "adds": "Naming emotion lowers tension, works on hostile people"
+  },
+  "F79": {
+   "label": "specific",
+   "baseline": "don't argue to win; seek to understand",
+   "adds": "Ask what not why, and not but; small agreed steps"
+  },
+  "F80": {
+   "label": "generic",
+   "baseline": "silence makes people uncomfortable, so they fill it"
+  },
+  "F81": {
+   "label": "novel"
+  },
+  "F82": {
+   "label": "novel"
+  },
+  "F83": {
+   "label": "novel"
+  },
+  "F84": {
+   "label": "novel"
+  },
+  "F85": {
+   "label": "novel"
+  },
+  "F86": {
+   "label": "specific",
+   "baseline": "body language speaks louder than words",
+   "adds": "Specific hard-to-fake cues: feet direction, gesturing, pulling away"
+  },
+  "F87": {
+   "label": "generic",
+   "baseline": "love yourself before you can love others"
+  },
+  "F88": {
+   "label": "novel"
+  },
+  "F89": {
+   "label": "novel"
+  },
+  "F90": {
+   "label": "novel"
+  },
+  "F91": {
+   "label": "novel"
+  },
+  "F92": {
+   "label": "novel"
+  },
+  "F93": {
+   "label": "novel"
+  },
+  "F94": {
+   "label": "novel"
+  },
+  "F95": {
+   "label": "generic",
+   "baseline": "company loyalty is rarely rewarded"
+  },
+  "F96": {
+   "label": "novel"
+  },
+  "F97": {
+   "label": "novel"
+  },
+  "F98": {
+   "label": "novel"
+  },
+  "F99": {
+   "label": "novel"
+  },
+  "F100": {
+   "label": "novel"
+  }
+ }
+}

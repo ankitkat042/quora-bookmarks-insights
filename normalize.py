@@ -213,11 +213,38 @@ def build(raw):
                     md = (own + "\n\n" if own else "") + amd
                     chars, images = achars + (chars if own else 0), aimgs
                     row["question"] = row["question"] or plain((ans.get("question") or {}).get("title")) or sh["title"]
+                    # The bookmark is someone's share; the content and its credit belong to
+                    # the original answer's author.
+                    row.update(shared_by=row["author"], post_url=row["url"],
+                               author=aname, author_url=aprofile,
+                               credential=(ans.get("authorCredential") or {}).get("translatedString"),
+                               created=when(ans.get("creationTime")) or row["created"],
+                               upvotes=ans.get("numUpvotes"), views=ans.get("numViews"),
+                               url=absolute(ans.get("url") or ans.get("permaUrl")) or sh["url"])
+                    row["flags"] = flags_of(co) | flags_of(ans)
                 else:
                     row["question"] = row["question"] or sh["title"]
+        row.setdefault("flags", flags_of(co))
+        row["flags"] = sorted(row["flags"])
         row.update(chars=chars, n_images=len(images), images=images, text_md=md)
         rows.append(row)
     return rows, complete, leftover
+
+
+def flags_of(obj):
+    """Quora's own flags on an answer or post that decide what may be republished."""
+    out = set()
+    if obj.get("isNotForReproduction") or obj.get("notForReproduction"):
+        out.add("not_for_reproduction")
+    if str(obj.get("moderationCollapseType") or "").startswith("plagiarism"):
+        out.add("plagiarism")
+    if obj.get("viewerHasAccess") is False:
+        out.add("paywalled")
+    sensitive = any((s.get("modifiers") or {}).get("is_sensitive")
+                    for sec in loads(obj.get("content")).get("sections", []) for s in sec.get("spans") or [])
+    if sensitive or obj.get("shouldBlurAllImages"):
+        out.add("sensitive_images")
+    return out
 
 
 def write_md(rows, path):

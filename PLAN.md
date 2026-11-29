@@ -11,7 +11,7 @@ step 8 (2026 review) have not. See [What actually ran](#what-actually-ran) at th
 | Text | 4.08M characters, about 1.0M tokens |
 | Written | 2010-2022, mostly 2017-2020 (1,630) |
 | Authors | 1,367; 1,607 bookmarks carry an author credential |
-| Images | 9,915 across 1,427 bookmarks; 989 downloaded |
+| Images | 9,915 across 1,427 bookmarks; 2,803 downloaded (the image-led ones) |
 | Known gaps | 37 paywalled previews (text ends in "..."), 7 shared answers deleted on Quora, 5 posts that only link out |
 
 `bookmarks.jsonl` is the single source: one bookmark per line, numbered `n`, with link,
@@ -106,7 +106,7 @@ Hand test so far: 5 images, all read correctly; 1 essential, 2 supporting, 2 dec
 ### 6. Support check
 
 A separate prompt, not the one that wrote the findings, labels every finding-citation pair
-**supports / partly / does not support**. Then I hand-check 50 random pairs and publish
+**supports / partly / does not support**. Then the main Claude session ("I" in this plan) hand-checks 50 random pairs and publishes
 the error rate. Gate: under 10% wrong, or the analyser is fixed and re-run.
 
 ### 7. Your pass (about 15 minutes)
@@ -178,7 +178,9 @@ An independent reviewer critiqued the first draft against a sample of the data. 
 ## Not done
 
 - No exact bookmark dates; only order.
-- No raw data, images or full answer text in the repo: the answers belong to their authors.
+- No raw data or images in the repo. Full answer text is published (except the link-only and
+  redacted ones) because the repo is private; the answers belong to their authors, so that should
+  be revisited before it is ever made public.
 
 ## What actually ran
 
@@ -195,16 +197,29 @@ everything between them is a script.
 | 3. Categories | 1 agent (`categories.md`) + 1 independent agent on 200 (`assign_check.md`) | 15 categories, 88% agreement (gate 85%) |
 | 4. Findings | platitude baseline (`platitudes.md`, written before any data) → 4 agents by category group (`findings.md`) → 1 merge agent (`merge.md`) | 113 → 100 findings, 15 generic, 6 cross-category themes |
 | 6. Support check | `stages.py pairs` → 3 agents on a different model (`support.md`) | 528 pairs: 459 supports, 65 partly, 4 no (dropped) |
-| 6b. Hand audit | 50 random pairs labelled blind by the main session | 0 wrong; 46/50 agree with the support check; disagreements only supports vs partly |
-| Scoring | `stages.py score` | distinct authors and questions, top-author share, in-field count; 14 strong, 85 moderate, 1 weak |
+| 6b. Hand audit | 50 random pairs labelled blind by the main Claude session (not by the repo owner) | 0 wrong; 46/50 agree with the support check; disagreements only supports vs partly |
+| Scoring | `stages.py score` | counting only `supports` (not `partly`): distinct authors and questions, top-author share, in-field count; 8 strong, 85 moderate, 7 weak |
+| Generic check | 1 independent agent (`generic.md`) compares each finding with the baseline | 27 generic, 23 specific, 50 novel; replaces the finding writers' own flag (15) |
+| 10. Spot-check | 25 random summaries read against their answers by the main session | 25 accurate in substance; 1 had added a verdict, removed |
+| 10. Coverage | `stages.py score` output | 354 of 1,186 answers with insight value (30%) clearly support a finding |
 | 9. Outputs | `publish.py --analysis`, `render.py`; executive summary written by hand from the scored findings | see README |
 
 Differences from the plan above:
 
 - **Findings were built per category group, then merged**, not over all claims at once: four
   agents each saw about 500 claims, and a merge step joined 11 cross-category duplicates.
-- **Categories are one level** (15) with no subcategories, as the review recommended.
-- **The support check passed almost everything.** That is expected, because the finding agents
-  only listed claims that fit each rule, but it means the check mainly catches mis-citations,
-  not weak findings. The hand audit agrees with it.
-- **Claim types were recounted** from the data, because the merge input's counts did not add up.
+- **Categories are one level** (15) with no subcategories, as the review recommended. The
+  stability check reused the same rules on a new sample rather than rebuilding the categories.
+- **The support check passed almost everything** (4 of 528 rejected). That is expected, because
+  the finding agents only listed claims that fit each rule. It checks each citation against the
+  model's summary and claims, not the answer itself, and it cannot find citations that were
+  missed, so it catches mis-citations rather than weak findings.
+- **Only clear support counts.** The first scoring counted `partly` as support; a review of the
+  commit caught it, and 6 of 14 "strong" findings dropped to moderate.
+- **The generic flag comes from a separate check**, because the finding writers flagged only 15
+  and missed several near-verbatim matches with the baseline.
+- **Shared posts are credited to the original author**, and the original answer's Quora flags
+  apply. The first version credited the person who shared the post and missed one "not for
+  reproduction" answer this way.
+- **Claim types are counted per answer**, not per finding, because the merge input's counts did
+  not add up.

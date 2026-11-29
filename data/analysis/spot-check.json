@@ -1,0 +1,9 @@
+{
+ "checked_by": "Claude (main session), reading each answer's text against its summary and claims",
+ "date": "2026-11-29",
+ "sample": "25 random bookmarks, seed 25",
+ "result": "25 of 25 accurate in substance",
+ "issues": {
+  "633": "summary added a verdict not in the answer ('several perks are widely disputed'); removed"
+ }
+}

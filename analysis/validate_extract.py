@@ -103,7 +103,7 @@ def main(argv):
                 merged.append(recs[n])
         totals.update(records=len(recs), missing=len(missing), quote_ok=qok, quote_bad=qbad,
                       images=sum(int(recs[n].get("images_viewed") or 0) for n in recs))
-        bad_batch = missing or extra or parse_err or errs.get("missing")
+        bad_batch = missing or extra or parse_err or errs.get("missing") or qbad or errs.get("kind") or errs.get("insight_value")
         failed |= bool(bad_batch)
         print("%s: %d/%d records%s%s%s | quotes ok %d, not found %d%s" % (
             name, len([n for n in ns if n in recs]), len(ns),
