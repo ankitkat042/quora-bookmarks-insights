@@ -12,6 +12,7 @@ So I finally decided to scrape them, using one of my recently bought cheap AI su
 
 - [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md): the one-page version. Start here.
 - [INSIGHTS.md](INSIGHTS.md): the ideas that many different authors arrived at, with who backs each one.
+- [REVIEW_2026.md](REVIEW_2026.md): whether the main ones still hold in 2026, with sources, and what I and an AI council think of them.
 - [CATEGORIES.md](CATEGORIES.md): every bookmark sorted into 15 categories, with a one-line summary.
 - [INTERESTS_OVER_TIME.md](INTERESTS_OVER_TIME.md): how what I saved changed over the years.
 - [ENTERTAINMENT.md](ENTERTAINMENT.md): the ones I saved just for fun.
@@ -86,7 +87,4 @@ The analysis steps in between (agents with the prompts in [analysis/prompts/](an
 
 **Then I had the whole thing reviewed, and it caught real bugs.** A separate agent went through the commit like a sceptical reviewer. It found that posts sharing someone else's answer were credited to the person who shared them, not the author, which skewed some author counts. It also found that one answer marked "not for reproduction" had slipped through via a share, and that "partly" support was being counted as full support, which inflated 6 of the 14 "strong" findings. It also caught summary numbers that didn't match the data and a claim that I had hand-checked something the AI had checked. All fixed.
 
-## What's next
-
-- Me going through the main findings and marking which ones I actually agree with, since saving something isn't the same as believing it.
-- Whether each finding still holds up in 2026, with dated sources for the factual ones.
+**Does any of it still hold?** Three research agents checked the 24 best-supported findings against current studies and guidelines, 101 sources in total. I started marking which ones I agree with, got through 8, and then handed the rest to a small council of three AI reviewers (an evidence sceptic, a practical mentor and a contrarian), who vote by majority. Result: 4 keep as they are, 17 hold with conditions, 3 should be dropped. The biggest correction is that money does buy happiness, up to well beyond the old $75,000 figure the answers leaned on. See [REVIEW_2026.md](REVIEW_2026.md).

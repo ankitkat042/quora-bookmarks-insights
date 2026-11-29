@@ -1,7 +1,7 @@
 # Plan: from 1,912 Quora bookmarks to insights
 
-Status (2026-11-29): steps 1-6, 9 and 10 have run; step 7 (your agree/disagree pass) and
-step 8 (2026 review) have not. See [What actually ran](#what-actually-ran) at the end.
+Status (2026-11-29): all steps have run. Step 7 was cut short at the owner's request: they
+answered 8 findings and a three-member AI council decided the other 16. See [What actually ran](#what-actually-ran) at the end.
 
 ## What we have
 
@@ -223,3 +223,14 @@ Differences from the plan above:
   reproduction" answer this way.
 - **Claim types are counted per answer**, not per finding, because the merge input's counts did
   not add up.
+
+### Steps 7 and 8 (2026-11-29)
+
+| Step | How | Result |
+|---|---|---|
+| 7. Agree pass | 24 findings (all 8 strong ones plus the best-supported others); the owner answered 8 before seeing any research, then asked not to be asked more | owner: 6 agree, 1 partly, 1 never thought about it (the third round was stopped at their request) |
+| 7b. Council | 3 agents in fixed roles (`council.md`): evidence sceptic, practical mentor, contrarian; majority decides, ties go to "partly" | 4 agree, 17 partly, 3 disagree |
+| 8. 2026 review | 3 research agents (`era.md`) with web search, at most 4 searches per finding | 101 sources; 1 holds, 20 hold with caveats, 1 weak evidence, 1 unverified, 1 judgement; `render_era.py` → REVIEW_2026.md |
+
+Of the 101 source links, 46 open for an automated check; most of the rest are publishers that block
+scripts (HTTP 403), and one moved PDF was repointed to the official site.

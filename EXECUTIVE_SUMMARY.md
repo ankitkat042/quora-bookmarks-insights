@@ -48,7 +48,11 @@ Bookmark order works as a rough timeline, newest first ([INTERESTS_OVER_TIME.md]
 - The main Claude session, not me, blind-checked 50 of those links (none wrong) and 25 summaries against their answers (all accurate, one had added a verdict, now removed). I haven't checked them myself.
 - 30% of the answers with something to say feed a finding; the rest are one-offs, listed in [CATEGORIES.md](CATEGORIES.md).
 
-## Not done yet
+## Does it still hold in 2026?
 
-- **My own agree/disagree pass** on the main findings, before anything here is called "what I believe".
-- **The 2026 review:** whether each finding still holds, with dated sources for the factual ones.
+The 24 best-supported findings were checked against current research ([REVIEW_2026.md](REVIEW_2026.md), with 101 sources). I answered 8 myself. A council of three AI reviewers (an evidence sceptic, a practical mentor and a contrarian) decided the rest.
+
+- **Keep:** test yourself instead of rereading, protect 7-8 hours of sleep, save first automatically and invest it, act on heart-attack warning signs.
+- **Drop or rewrite:** "money doesn't buy happiness" (the $75,000 plateau it relied on was overturned in 2021-2023), "you can top JEE without the grind" (survivor stories), and "hardship builds success" (on average it lowers the odds).
+- **Everything else is "yes, with conditions"** (17 of 24). For example, exercise is about the weekly total, so weekends count. Habits take two to three months, not 1% a day. A top college still helps with a first job, even though skill matters more.
+- **What changed since 2017-2020:** short video made the phone the main enemy of focus and sleep; AI made drafts and practice questions free but entry-level skills less safe; SIPs made saving automatic and easy credit made overspending easy too.
