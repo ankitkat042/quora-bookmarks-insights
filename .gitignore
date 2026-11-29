@@ -1,0 +1,15 @@
+# Personal data and third-party content: never committed.
+# raw/ holds the browser export, which includes a logged-in Quora page sample.
+raw/
+images/
+quora-bookmarks-raw-*.json
+bookmarks.jsonl
+bookmarks.md
+image_notes.jsonl
+work/
+
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
+*.part
